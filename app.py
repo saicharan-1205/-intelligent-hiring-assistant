@@ -62,14 +62,14 @@ st.markdown("""
     }
     
     /* Glassmorphism Cards */
-    .glass-card {
-        background: rgba(20, 24, 46, 0.6);
-        backdrop-filter: blur(12px);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 16px;
-        padding: 24px;
-        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
-        margin-bottom: 20px;
+    .glass-card, [data-testid="stBorder"] {
+        background: rgba(20, 24, 46, 0.6) !important;
+        backdrop-filter: blur(12px) !important;
+        border: 1px solid rgba(255, 255, 255, 0.08) !important;
+        border-radius: 16px !important;
+        padding: 24px !important;
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4) !important;
+        margin-bottom: 20px !important;
     }
     
     /* Custom Metric Display */
@@ -193,28 +193,26 @@ if mode == "Evaluate Resumes":
     col_jd, col_resume = st.columns(2)
     
     with col_jd:
-        st.markdown('<div class="glass-card">', unsafe_allow_html=True)
-        st.subheader("📋 Job Description / Requirements")
-        jd_input = st.text_area(
-            "Paste the target Job Description or requirements here:",
-            height=280,
-            placeholder="We are looking for a Senior Software Engineer with 5+ years of experience in Python, AWS Cloud services, Docker containers, and database design. Experience with REST APIs and CI/CD pipelines is required..."
-        )
-        st.markdown('</div>', unsafe_allow_html=True)
+        with st.container(border=True):
+            st.subheader("📋 Job Description / Requirements")
+            jd_input = st.text_area(
+                "Paste the target Job Description or requirements here:",
+                height=280,
+                placeholder="We are looking for a Senior Software Engineer with 5+ years of experience in Python, AWS Cloud services, Docker containers, and database design. Experience with REST APIs and CI/CD pipelines is required..."
+            )
         
     with col_resume:
-        st.markdown('<div class="glass-card">', unsafe_allow_html=True)
-        st.subheader("📄 Candidate Resume")
-        upload_file = st.file_uploader("Upload candidate resume (PDF or TXT):", type=["pdf", "txt"])
-        
-        st.markdown("<p style='text-align: center; color: #94a3b8; margin: 10px 0;'>- OR -</p>", unsafe_allow_html=True)
-        
-        resume_text_input = st.text_area(
-            "Paste resume text directly:",
-            height=150,
-            placeholder="John Doe\nSoftware Engineer with 6 years experience specializing in Python development, Docker virtualization, Postgres, and AWS clouds..."
-        )
-        st.markdown('</div>', unsafe_allow_html=True)
+        with st.container(border=True):
+            st.subheader("📄 Candidate Resume")
+            upload_file = st.file_uploader("Upload candidate resume (PDF or TXT):", type=["pdf", "txt"])
+            
+            st.markdown("<p style='text-align: center; color: #94a3b8; margin: 10px 0;'>- OR -</p>", unsafe_allow_html=True)
+            
+            resume_text_input = st.text_area(
+                "Paste resume text directly:",
+                height=150,
+                placeholder="John Doe\nSoftware Engineer with 6 years experience specializing in Python development, Docker virtualization, Postgres, and AWS clouds..."
+            )
 
     # Trigger Evaluation Button
     if st.button("🚀 Analyze Candidate Profile"):
