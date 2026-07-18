@@ -174,14 +174,16 @@ mode = st.sidebar.radio(
     ["Evaluate Resumes", "Model Training Dashboard"]
 )
 
+# Option to use deep learning models (requires download on first run)
+use_dl = st.sidebar.checkbox(
+    "Use Deep Learning Embeddings",
+    value=False,
+    help="Check this to download/use SentenceTransformers for concept-level matching. Uncheck to run instantly using local TF-IDF."
+)
+
+# Sidebar Footer Caption
 st.sidebar.markdown("---")
-st.sidebar.markdown("""
-**About the System**
-*   **Resume Classifier**: Logistic Regression model classifying CVs into roles.
-*   **Semantic Matching**: Cosine similarity via Sentence-Transformers / TF-IDF.
-*   **Intelligent Explanations**: Gemini 2.5 Flash pipeline.
-*   **Interactive Conversational agent**: Stateful RAG candidate chatbot.
-""")
+st.sidebar.markdown("<div style='text-align: center; color: #64748b; font-size: 0.85rem;'>AI-Powered intelligent recruitment dashboard v1.0</div>", unsafe_allow_html=True)
 
 # Mode 1: Evaluate Resumes
 if mode == "Evaluate Resumes":
@@ -253,9 +255,9 @@ if mode == "Evaluate Resumes":
                 role_confidence = classification_results[0]["confidence"]
                 
                 # 2. Compute similarity match
-                if st.session_state.resume_matcher is None:
-                    with st.spinner("Initializing AI Matcher Model... (this may take a few seconds on first run)"):
-                        st.session_state.resume_matcher = ResumeMatcher()
+                if st.session_state.resume_matcher is None or st.session_state.resume_matcher.use_deep_learning != use_dl:
+                    with st.spinner("Initializing AI Matcher Model... (this may take a few seconds on first run)" if use_dl else "Running fast match..."):
+                        st.session_state.resume_matcher = ResumeMatcher(use_deep_learning=use_dl)
                 matcher = st.session_state.resume_matcher
                 similarity_score = matcher.compute_similarity(cleaned_resume, cleaned_jd)
                 

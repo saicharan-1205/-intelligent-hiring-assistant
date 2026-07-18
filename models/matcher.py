@@ -3,19 +3,20 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 class ResumeMatcher:
-    def __init__(self):
-        self.use_deep_learning = True
+    def __init__(self, use_deep_learning=False):
+        self.use_deep_learning = use_deep_learning
         self.model = None
-        try:
-            print("Attempting to load sentence-transformers model...")
-            from sentence_transformers import SentenceTransformer
-            # Use a tiny, extremely fast and lightweight transformer (approx 80MB)
-            self.model = SentenceTransformer("all-MiniLM-L6-v2")
-            print("Successfully loaded SentenceTransformer 'all-MiniLM-L6-v2'.")
-        except Exception as e:
-            print(f"Could not load sentence-transformers due to: {e}.")
-            print("Falling back to local TF-IDF vectorizer for semantic matching.")
-            self.use_deep_learning = False
+        if self.use_deep_learning:
+            try:
+                print("Attempting to load sentence-transformers model...")
+                from sentence_transformers import SentenceTransformer
+                # Use a tiny, extremely fast and lightweight transformer (approx 80MB)
+                self.model = SentenceTransformer("all-MiniLM-L6-v2")
+                print("Successfully loaded SentenceTransformer 'all-MiniLM-L6-v2'.")
+            except Exception as e:
+                print(f"Could not load sentence-transformers due to: {e}.")
+                print("Falling back to local TF-IDF vectorizer for semantic matching.")
+                self.use_deep_learning = False
 
     def compute_similarity(self, resume_text: str, job_description: str) -> float:
         """Computes the similarity score between a resume and job description.
