@@ -1,3 +1,21 @@
+import os
+from google import genai
+from google.genai import types
+
+def get_gemini_client(api_key=None):
+    """Initializes and returns a Google Gen AI client.
+    First checks the provided api_key argument, then falls back to GEMINI_API_KEY env variable.
+    """
+    key = api_key or os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return None
+    try:
+        # Create client using the official google-genai library
+        return genai.Client(api_key=key)
+    except Exception as e:
+        print(f"Error initializing GenAI client: {e}")
+        return None
+
 def extract_candidate_name(resume_text: str) -> str:
     """Extracts candidate name from the first line of resume text."""
     if not resume_text or not resume_text.strip():
