@@ -1,10 +1,13 @@
 # 💼 AI-Powered Intelligent Hiring Assistant & Candidate RAG Mentor
 
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Streamlit_Cloud-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://intelligent-hiring-assistant-tadkx2h4dze2kvunxk8oen.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Gemini AI](https://img.shields.io/badge/Google%20Gemini-8E44AD?style=for-the-badge&logo=google&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+> 🔗 **Live Web Application**: [https://intelligent-hiring-assistant-tadkx2h4dze2kvunxk8oen.streamlit.app/](https://intelligent-hiring-assistant-tadkx2h4dze2kvunxk8oen.streamlit.app/)
 
 An end-to-end intelligent recruitment evaluation platform and candidate career mentor. The system parses resumes, predicts job role suitability using an **Ensemble Random Forest Classifier**, measures semantic alignment using **SentenceTransformers / TF-IDF**, and generates humanized, personalized career advice and RAG chatbot interactions powered by **Google Gemini 2.5 Flash**.
 
