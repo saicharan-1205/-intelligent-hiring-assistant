@@ -14,7 +14,7 @@ st.set_page_config(
 
 # Imports from project modules
 from services.parser import parse_resume, clean_text
-from models.classifier import predict_job_role, train_classifier, JOB_ROLES
+from models.classifier import predict_job_role, train_classifier, get_top_feature_importances, JOB_ROLES
 from models.matcher import ResumeMatcher
 from services.llm_helper import generate_explainable_feedback, get_chatbot_response
 
@@ -378,27 +378,47 @@ if mode == "Evaluate Resumes":
                 st.markdown(results['feedback_report'])
             
         with tab_chat:
-            st.subheader("💬 Ask Questions to the Hiring Assistant")
-            st.info("Ask about resume optimization, questions to prepare for, or why your profile scored this way.")
+            st.subheader("💬 Candidate AI Career Mentor")
+            st.info("Ask Alex about resume optimization, questions to prepare for, or why your profile scored this way.")
             
+            # Quick Prompt Pills
+            st.markdown("**💡 Quick Prompt Starters:**")
+            p_col1, p_col2, p_col3, p_col4 = st.columns(4)
+            selected_prompt = None
+            with p_col1:
+                if st.button("🔍 What key skills am I missing?", key="pill_1"):
+                    selected_prompt = "What are the most critical missing skills from the job description that I should add to my resume?"
+            with p_col2:
+                if st.button("🎤 Ask me a mock interview question", key="pill_2"):
+                    selected_prompt = "Can you ask me a realistic technical mock interview question based on this job description and my resume?"
+            with p_col3:
+                if st.button("✍️ How to improve my summary?", key="pill_3"):
+                    selected_prompt = "How can I rewrite my professional summary to better match this job role?"
+            with p_col4:
+                if st.button("📊 Explain my fit score", key="pill_4"):
+                    selected_prompt = "Can you explain in simple, human terms why I got my fit score and what my strengths are?"
+
             # Display Chat History
             for message in st.session_state.chat_history:
                 with st.chat_message(message["role"]):
                     st.markdown(message["content"])
             
-            # Get User Chat Input
-            if user_chat_input := st.chat_input("Ask a question about the job or your application..."):
+            # Determine prompt source (either text input or clicked pill)
+            user_chat_input = st.chat_input("Ask a question about the job or your application...")
+            prompt_to_send = user_chat_input or selected_prompt
+
+            if prompt_to_send:
                 # Display user message
                 with st.chat_message("user"):
-                    st.markdown(user_chat_input)
+                    st.markdown(prompt_to_send)
                 # Store user message
-                st.session_state.chat_history.append({"role": "user", "content": user_chat_input})
+                st.session_state.chat_history.append({"role": "user", "content": prompt_to_send})
                 
                 # Generate AI response
-                with st.spinner("Assistant is typing..."):
+                with st.spinner("Alex is typing..."):
                     chat_response = get_chatbot_response(
                         st.session_state.chat_history[:-1], # pass history
-                        user_chat_input,
+                        prompt_to_send,
                         results["resume_text"],
                         results["jd_text"],
                         api_key=api_key
@@ -425,8 +445,8 @@ else:
     with col_cfg1:
         st.markdown(f"""
         **Classification Architecture:**
-        *   **Feature Extractor**: Term Frequency - Inverse Document Frequency (TF-IDF)
-        *   **Model**: Logistic Regression Multi-Class Classifier
+        *   **Feature Extractor**: Sublinear TF-IDF Vectorizer (1,500 features, 1-2 N-Grams)
+        *   **Classifier Algorithm**: **Ensemble Random Forest Classifier (100 Decision Trees)**
         *   **Classes**: {", ".join(JOB_ROLES)}
         *   **Saved Model Location**: `models/resume_classifier.pkl`
         """)
@@ -435,9 +455,21 @@ else:
         st.markdown(f"""
         **Semantic Similarity Matching:**
         *   **Local DL Model**: SentenceTransformer `all-MiniLM-L6-v2` (80M parameters)
-        *   **Backup Matching Engine**: TF-IDF Matrix Cosine Similarity
+        *   **Offline Matching Engine**: Fast Matrix Cosine Similarity (TF-IDF)
         """)
         
+    st.markdown("---")
+    st.subheader("🌟 Model Feature Importances (Top Influential Skills)")
+    try:
+        top_feats = get_top_feature_importances(top_n=10)
+        if top_feats:
+            feats_df = pd.DataFrame(top_feats)
+            st.bar_chart(feats_df.set_index("feature")["importance"])
+        else:
+            st.info("Train the model to calculate feature importances.")
+    except Exception as e:
+        st.warning(f"Could not load feature importances: {e}")
+
     st.markdown("---")
     st.subheader("🛠️ Retrain Classifier Model")
     st.info("You can train the classification model on either the default generated mock dataset or a custom downloaded Kaggle resume CSV file placed in the `data/` directory.")
@@ -451,7 +483,7 @@ else:
     
     with col_btn1:
         if st.button("🔄 Generate Mock & Re-train Model"):
-            with st.spinner("Generating dataset and training model..."):
+            with st.spinner("Generating dataset and training Random Forest model..."):
                 try:
                     # Clear existing files if they exist to force retrain
                     for f_path in ["models/resume_classifier.pkl", "models/vectorizer.pkl"]:
@@ -461,7 +493,8 @@ else:
                     train_classifier()
                     # Reset matcher to ensure updates are reflected on next run
                     st.session_state.resume_matcher = None
-                    st.success("✅ Model retrained successfully on 1000 generated synthetic resumes!")
+                    st.success("✅ Random Forest model retrained successfully on 1,000 synthetic resumes!")
+                    st.rerun()
                 except Exception as e:
                     st.error(f"Error training model: {e}")
                     

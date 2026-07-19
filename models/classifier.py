@@ -72,7 +72,9 @@ def generate_mock_dataset(num_records=1000):
     return csv_path
 
 def train_classifier(dataset_path=None):
-    """Trains a TF-IDF + Logistic Regression model on the resume dataset."""
+    """Trains an Ensemble Random Forest Classifier model on the resume dataset."""
+    from sklearn.ensemble import RandomForestClassifier
+
     if dataset_path is None or not os.path.exists(dataset_path):
         csv_path = os.path.join(DATA_DIR, "resume_dataset.csv")
         if not os.path.exists(csv_path):
@@ -85,8 +87,7 @@ def train_classifier(dataset_path=None):
     print(f"Loading dataset from {dataset_path}...")
     df = pd.read_csv(dataset_path)
     
-    # Preprocess text (combine skills and job role terms if helpful, here we classify based on Skills column)
-    # Fill NA values
+    # Preprocess text
     df['Skills'] = df['Skills'].fillna('')
     df['Education'] = df['Education'].fillna('')
     
@@ -99,20 +100,20 @@ def train_classifier(dataset_path=None):
     # Train-test split
     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42, stratify=y)
 
-    # Vectorize text features
-    print("Vectorizing text using TF-IDF...")
-    vectorizer = TfidfVectorizer(max_features=1000, ngram_range=(1, 2))
+    # Vectorize text features using sublinear TF-IDF scaling and n-grams
+    print("Vectorizing text using TF-IDF with sublinear scaling (1-2 n-grams)...")
+    vectorizer = TfidfVectorizer(max_features=1500, ngram_range=(1, 2), sublinear_tf=True)
     X_train_vec = vectorizer.fit_transform(X_train)
     X_test_vec = vectorizer.transform(X_test)
 
-    # Train model
-    print("Training Logistic Regression classifier...")
-    model = LogisticRegression(max_iter=500, C=1.0)
+    # Train Random Forest Ensemble Model
+    print("Training Ensemble Random Forest Classifier (100 Decision Trees)...")
+    model = RandomForestClassifier(n_estimators=100, max_depth=18, random_state=42, n_jobs=-1)
     model.fit(X_train_vec, y_train)
 
     # Evaluate
     y_pred = model.predict(X_test_vec)
-    print("\nModel Evaluation:")
+    print("\nModel Evaluation (Ensemble Random Forest):")
     print(classification_report(y_test, y_pred))
 
     # Save vectorizer and model
@@ -120,8 +121,33 @@ def train_classifier(dataset_path=None):
         pickle.dump(model, f)
     with open(VECTORIZER_PATH, "wb") as f:
         pickle.dump(vectorizer, f)
-    print(f"Model saved to {MODEL_PATH}")
+    print(f"Random Forest model saved to {MODEL_PATH}")
     print(f"Vectorizer saved to {VECTORIZER_PATH}")
+
+def get_top_feature_importances(top_n=10):
+    """Retrieves top N feature importances from the trained Random Forest model."""
+    if not os.path.exists(MODEL_PATH) or not os.path.exists(VECTORIZER_PATH):
+        train_classifier()
+
+    with open(MODEL_PATH, "rb") as f:
+        model = pickle.load(f)
+    with open(VECTORIZER_PATH, "rb") as f:
+        vectorizer = pickle.load(f)
+
+    if not hasattr(model, "feature_importances_"):
+        return []
+
+    importances = model.feature_importances_
+    feature_names = vectorizer.get_feature_names_out()
+    
+    sorted_indices = np.argsort(importances)[::-1][:top_n]
+    top_features = []
+    for idx in sorted_indices:
+        top_features.append({
+            "feature": feature_names[idx],
+            "importance": float(importances[idx])
+        })
+    return top_features
 
 def predict_job_role(resume_text: str):
     """Predicts the matching job role for a given resume text."""
