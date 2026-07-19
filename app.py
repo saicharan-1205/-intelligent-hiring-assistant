@@ -18,135 +18,251 @@ from models.classifier import predict_job_role, train_classifier, get_top_featur
 from models.matcher import ResumeMatcher
 from services.llm_helper import generate_explainable_feedback, get_chatbot_response
 
-# CSS for styling the Streamlit App with premium aesthetics (dark mode, glassmorphism, glowing metrics)
+# CSS for styling the Streamlit App with premium SaaS aesthetics (dark mode, neon glassmorphism, glowing cards)
 st.markdown("""
 <style>
-    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
     
-    /* Apply font */
+    /* Apply fonts */
     html, body, [class*="css"] {
-        font-family: 'Outfit', sans-serif;
+        font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif !important;
     }
     
-    /* Main container background */
+    /* Main container background with subtle radial glow */
     .stApp {
-        background-color: #0d0f18;
-        color: #f1f3f9;
+        background: radial-gradient(circle at 50% -10%, #1e1145 0%, #0a0b16 45%, #04050a 100%) !important;
+        color: #f1f5f9 !important;
     }
     
-    /* Gradient Banner */
-    .banner {
-        background: linear-gradient(135deg, #1f1147 0%, #0a0524 100%);
-        padding: 35px 30px;
-        border-radius: 18px;
-        border: 1px solid rgba(127, 0, 255, 0.3);
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-        margin-bottom: 25px;
+    /* Hide default Streamlit top header bar padding */
+    header[data-testid="stHeader"] {
+        background: transparent !important;
+    }
+    
+    /* Sleek Dark Glass Sidebar */
+    section[data-testid="stSidebar"] {
+        background: rgba(10, 11, 22, 0.9) !important;
+        border-right: 1px solid rgba(168, 85, 247, 0.15) !important;
+        backdrop-filter: blur(20px) !important;
+    }
+    
+    section[data-testid="stSidebar"] .stMarkdown h3 {
+        color: #c084fc !important;
+        font-weight: 700 !important;
+        font-size: 1.1rem !important;
+        letter-spacing: 0.5px !important;
+    }
+
+    /* Premium Banner Header */
+    .hero-banner {
+        background: linear-gradient(135deg, rgba(30, 27, 75, 0.7) 0%, rgba(15, 23, 42, 0.8) 100%);
+        padding: 40px 30px;
+        border-radius: 24px;
+        border: 1px solid rgba(168, 85, 247, 0.3);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(16px);
+        margin-bottom: 30px;
         text-align: center;
-    }
-    .banner h1 {
-        color: #ffffff !important;
-        font-weight: 800;
-        font-size: 2.8rem;
-        margin: 0;
-        letter-spacing: -0.5px;
-        background: linear-gradient(45deg, #a855f7, #ec4899, #3b82f6);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-    }
-    .banner p {
-        color: #b0b4d4;
-        font-size: 1.1rem;
-        margin-top: 10px;
-        margin-bottom: 0;
+        position: relative;
+        overflow: hidden;
     }
     
-    /* Glassmorphism Cards */
-    .glass-card, [data-testid="stBorder"] {
-        background: rgba(20, 24, 46, 0.6) !important;
-        backdrop-filter: blur(12px) !important;
-        border: 1px solid rgba(255, 255, 255, 0.08) !important;
-        border-radius: 16px !important;
+    .hero-banner::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(168, 85, 247, 0.12) 0%, transparent 60%);
+        pointer-events: none;
+    }
+    
+    .hero-badge {
+        display: inline-block;
+        background: rgba(168, 85, 247, 0.15);
+        color: #e9d5ff;
+        border: 1px solid rgba(168, 85, 247, 0.4);
+        padding: 6px 16px;
+        border-radius: 30px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+    }
+    
+    .hero-title {
+        font-weight: 800 !important;
+        font-size: 3rem !important;
+        margin: 0 !important;
+        letter-spacing: -1px !important;
+        background: linear-gradient(135deg, #ffffff 0%, #e9d5ff 40%, #c084fc 70%, #60a5fa 100%);
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        line-height: 1.15 !important;
+    }
+    
+    .hero-sub {
+        color: #94a3b8;
+        font-size: 1.15rem;
+        margin-top: 10px;
+        font-weight: 400;
+    }
+    
+    /* High-contrast Glassmorphism Cards & Native Border Overrides */
+    div[data-testid="stVerticalBlockBorderDiv"], div[data-testid="stBorder"] {
+        background: rgba(15, 18, 37, 0.75) !important;
+        backdrop-filter: blur(16px) !important;
+        border: 1px solid rgba(168, 85, 247, 0.25) !important;
+        border-radius: 20px !important;
         padding: 24px !important;
-        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4) !important;
-        margin-bottom: 20px !important;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5) !important;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    }
+    
+    div[data-testid="stVerticalBlockBorderDiv"]:hover, div[data-testid="stBorder"]:hover {
+        border-color: rgba(168, 85, 247, 0.55) !important;
+        box-shadow: 0 20px 45px rgba(124, 58, 237, 0.25) !important;
+        transform: translateY(-3px) !important;
+    }
+    
+    /* Styled Input Fields (Text Areas, Text Inputs) */
+    div[data-baseweb="textarea"] textarea, div[data-baseweb="input"] input {
+        background-color: rgba(8, 10, 22, 0.85) !important;
+        color: #f8fafc !important;
+        border: 1px solid rgba(255, 255, 255, 0.12) !important;
+        border-radius: 12px !important;
+        font-size: 0.95rem !important;
+        transition: all 0.2s ease !important;
+    }
+    
+    div[data-baseweb="textarea"] textarea:focus, div[data-baseweb="input"] input:focus {
+        border-color: #c084fc !important;
+        box-shadow: 0 0 16px rgba(192, 132, 252, 0.35) !important;
+        background-color: rgba(11, 14, 29, 0.95) !important;
+    }
+    
+    /* File Uploader Box */
+    section[data-testid="stFileUploader"] {
+        background: rgba(10, 12, 26, 0.6) !important;
+        border: 2px dashed rgba(168, 85, 247, 0.3) !important;
+        border-radius: 16px !important;
+        padding: 15px !important;
+        transition: all 0.3s ease !important;
+    }
+    section[data-testid="stFileUploader"]:hover {
+        border-color: #c084fc !important;
+        background: rgba(15, 18, 38, 0.8) !important;
+    }
+    
+    /* Glowing Primary Action Button */
+    .stButton > button {
+        background: linear-gradient(135deg, #8b5cf6 0%, #d946ef 100%) !important;
+        color: #ffffff !important;
+        border: none !important;
+        padding: 14px 36px !important;
+        border-radius: 14px !important;
+        font-weight: 700 !important;
+        font-size: 1.1rem !important;
+        letter-spacing: 0.5px !important;
+        box-shadow: 0 8px 25px rgba(139, 92, 246, 0.45) !important;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+        width: 100% !important;
+        cursor: pointer !important;
+    }
+    
+    .stButton > button:hover {
+        transform: translateY(-2px) scale(1.01) !important;
+        box-shadow: 0 12px 35px rgba(217, 70, 239, 0.6) !important;
+        background: linear-gradient(135deg, #9333ea 0%, #f43f5e 100%) !important;
+    }
+    
+    /* Styled Tabs */
+    button[data-baseweb="tab"] {
+        font-size: 1.05rem !important;
+        font-weight: 600 !important;
+        color: #94a3b8 !important;
+        padding: 12px 24px !important;
+        border-radius: 8px 8px 0 0 !important;
+        transition: all 0.2s ease !important;
+    }
+    
+    button[data-baseweb="tab"][aria-selected="true"] {
+        color: #e9d5ff !important;
+        border-bottom: 3px solid #c084fc !important;
+        background: rgba(168, 85, 247, 0.1) !important;
     }
     
     /* Custom Metric Display */
-    .metric-title {
-        font-size: 0.95rem;
-        font-weight: 600;
-        text-transform: uppercase;
-        color: #94a3b8;
-        letter-spacing: 1px;
-        margin-bottom: 5px;
+    .metric-card-glow {
+        background: rgba(15, 18, 38, 0.85);
+        border: 1px solid rgba(168, 85, 247, 0.3);
+        border-radius: 18px;
+        padding: 22px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.4);
     }
+    
+    .metric-title {
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: #a7f3d0;
+        letter-spacing: 1.5px;
+        margin-bottom: 8px;
+    }
+    
     .metric-value-similarity {
-        font-size: 3.2rem;
+        font-size: 3.5rem;
         font-weight: 800;
-        background: linear-gradient(45deg, #3b82f6, #06b6d4);
+        background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        line-height: 1;
+    }
+    
+    .metric-value-role {
+        font-size: 2.2rem;
+        font-weight: 800;
+        background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         line-height: 1.1;
     }
-    .metric-value-role {
-        font-size: 2.2rem;
-        font-weight: 700;
-        background: linear-gradient(45deg, #10b981, #34d399);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        line-height: 1.2;
-        margin-top: 5px;
-    }
     
-    /* Accent tags */
+    /* Accent Tags */
     .tag-matched {
         background-color: rgba(16, 185, 129, 0.15);
         color: #34d399;
-        border: 1px solid rgba(16, 185, 129, 0.3);
-        padding: 4px 10px;
-        border-radius: 20px;
+        border: 1px solid rgba(16, 185, 129, 0.35);
+        padding: 6px 14px;
+        border-radius: 30px;
         font-size: 0.85rem;
         display: inline-block;
         margin: 4px;
-        font-weight: 500;
+        font-weight: 600;
     }
     .tag-missing {
-        background-color: rgba(239, 68, 68, 0.15);
-        color: #fca5a5;
-        border: 1px solid rgba(239, 68, 68, 0.3);
-        padding: 4px 10px;
-        border-radius: 20px;
+        background-color: rgba(244, 63, 94, 0.15);
+        color: #fb7185;
+        border: 1px solid rgba(244, 63, 94, 0.35);
+        padding: 6px 14px;
+        border-radius: 30px;
         font-size: 0.85rem;
         display: inline-block;
         margin: 4px;
-        font-weight: 500;
-    }
-    
-    /* Buttons */
-    .stButton>button {
-        background: linear-gradient(90deg, #7c3aed, #db2777) !important;
-        color: white !important;
-        border: none !important;
-        padding: 12px 30px !important;
-        border-radius: 30px !important;
-        font-weight: 600 !important;
-        box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4) !important;
-        transition: all 0.3s ease !important;
-        width: 100%;
-    }
-    .stButton>button:hover {
-        transform: translateY(-2px) !important;
-        box-shadow: 0 6px 20px rgba(124, 58, 237, 0.6) !important;
+        font-weight: 600;
     }
 </style>
 """, unsafe_allow_html=True)
 
-# App Title & Description
+# App Title & Description (Hero Banner)
 st.markdown("""
-<div class="banner">
-    <h1>AI-Powered Intelligent Hiring Assistant</h1>
-    <p>An end-to-end recruitment evaluation & retriever-based candidate conversational interface</p>
+<div class="hero-banner">
+    <div class="hero-badge">🟢 AI Recruitment Engine v2.0</div>
+    <h1 class="hero-title">Intelligent Hiring Assistant</h1>
+    <p class="hero-sub">Autonomous Candidate Evaluation, Semantic Skill Matcher & RAG Mentor Pipeline</p>
 </div>
 """, unsafe_allow_html=True)
 
