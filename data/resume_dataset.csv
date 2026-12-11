@@ -1,0 +1,1001 @@
+Name,YearsExperience,Skills,Education,JobRole
+Charlie Smith,1,"Marketing, Data Analytics, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Product Roadmap, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Bob Rodriguez,8,"Marketing, Lead Generation, R, Communication, Sales Pitch, Statistics, Negotiation, Cold Calling",Bachelors,Sales Representative
+Bob Miller,5,"Customer Relationship Management, Lead Generation, Creativity, Web Design, Communication, Sales Pitch, Salesforce, Cold Calling",Bachelors,Sales Representative
+John Rodriguez,12,"UI/UX, Data Analytics, Figma, Visual Arts, Creativity, InDesign, Photoshop, Scrum",PhD,Graphic Designer
+Fiona Jones,6,"CSS, Java, JavaScript, HTML, SQL, Onboarding, Talent Acquisition",Bachelors,Software Engineer
+Michael Williams,9,"Customer Relationship Management, Lead Generation, Employee Relations, Conflict Resolution, Performance Management, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Emily Anderson,4,"Marketing, Lead Generation, Algorithms, CSS, Java, C++, Python, Docker, Node.js, SQL",Associate Degree,Software Engineer
+David Miller,11,"Marketing, CRM, Customer Relationship Management, Java, Communication, Sales Pitch, Salesforce, Data Structures, Negotiation, Cold Calling",Bachelors,Sales Representative
+Diana Davis,11,"Algorithms, CSS, Java, C++, Pandas, HTML, Statistics, Docker, SQL, Node.js",Bachelors,Software Engineer
+Emily Martinez,12,"Marketing, CRM, Customer Relationship Management, Lead Generation, Conflict Resolution, Talent Acquisition, Salesforce, Negotiation, Cold Calling",Associate Degree,Sales Representative
+George Brown,15,"Marketing, CRM, Deep Learning, Customer Relationship Management, Communication, Salesforce, Data Visualization, Negotiation, Cold Calling",PhD,Sales Representative
+Bob Williams,3,"Marketing, CRM, Lead Generation, Java, Communication, Sales Pitch, HTML",Associate Degree,Sales Representative
+Emily Martinez,0,"Data Analytics, Stakeholder Management, Illustrator, User Stories, Product Roadmap, Market Research, Typography",Bachelors,Product Manager
+Alice Anderson,13,"Employee Relations, Conflict Resolution, CSS, Performance Management, Communication, Node.js, Talent Acquisition, HR Policies, Onboarding, Recruiting",Associate Degree,HR Manager
+Diana Davis,1,"Git, Customer Relationship Management, Algorithms, CSS, Java, JavaScript, Communication, Docker, SQL, React, Data Structures",Masters,Software Engineer
+Bob Brown,9,"Deep Learning, Conflict Resolution, SQL, NumPy, Talent Acquisition, PyTorch, Machine Learning, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Emily Anderson,7,"Git, CSS, Leadership, JavaScript, Product Lifecycle, HTML, Python, Node.js, SQL, Data Structures",Masters,Software Engineer
+Sarah Davis,4,"UI/UX, CRM, Visual Arts, Illustrator, Creativity, Web Design, Communication, Adobe Creative Suite, InDesign, Photoshop",Bachelors,Graphic Designer
+Charlie Smith,12,"CSS, Java, C++, JavaScript, SQL, Node.js, NumPy, React, Data Structures, Data Visualization",Bachelors,Software Engineer
+Michael Brown,0,"Data Analytics, Visual Arts, Leadership, User Stories, SQL, Agile, Product Roadmap, Market Research, Photoshop, Scrum",Masters,Product Manager
+Emily Johnson,11,"Marketing, Deep Learning, Lead Generation, Python, NumPy, PyTorch, TensorFlow",Bachelors,Data Scientist
+Michael Rodriguez,3,"UI/UX, Figma, Visual Arts, Web Design, Adobe Creative Suite, Data Visualization, Photoshop, TensorFlow, Typography",Bachelors,Graphic Designer
+George Miller,0,"Marketing, Customer Relationship Management, Lead Generation, User Stories, Communication, Salesforce, Market Research, Negotiation",Masters,Sales Representative
+Charlie Davis,10,"Marketing, UI/UX, Visual Arts, Lead Generation, Illustrator, Creativity, Web Design, Adobe Creative Suite, Typography",Bachelors,Graphic Designer
+Jane Jones,1,"CSS, Java, C++, JavaScript, Python, Docker, Node.js, SQL, Adobe Creative Suite, Data Structures, InDesign",Associate Degree,Software Engineer
+Michael Johnson,6,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Web Design, Adobe Creative Suite, Python, Node.js, InDesign, Photoshop",Bachelors,Graphic Designer
+Charlie Miller,12,"Lead Generation, C++, Communication, Sales Pitch, Salesforce, React, Negotiation, Cold Calling",Bachelors,Sales Representative
+Emily Garcia,15,"Git, Visual Arts, Illustrator, Algorithms, Creativity, Web Design, Adobe Creative Suite, Photoshop, Typography",Associate Degree,Graphic Designer
+Michael Williams,3,"Marketing, CRM, Customer Relationship Management, Lead Generation, R, Communication, Sales Pitch, Salesforce, PyTorch, Negotiation, Cold Calling",Masters,Sales Representative
+George Miller,10,"Figma, Visual Arts, Illustrator, Performance Management, Web Design, Adobe Creative Suite, HR Policies, Typography",Masters,Graphic Designer
+Hannah Williams,4,"Conflict Resolution, Employee Relations, Performance Management, Java, JavaScript, Communication, HR Policies, Onboarding, Talent Acquisition",Associate Degree,HR Manager
+Ethan Jones,10,"Git, CRM, Algorithms, CSS, Java, HTML, Data Structures, Docker, Node.js, Sales Pitch, React",Bachelors,Software Engineer
+Sarah Davis,7,"UI/UX, Visual Arts, Illustrator, Web Design, Communication, Adobe Creative Suite, Photoshop, Talent Acquisition",Associate Degree,Graphic Designer
+Michael Johnson,15,"Stakeholder Management, R, Statistics, SQL, NumPy, PyTorch, TensorFlow, Data Visualization",Bachelors,Data Scientist
+David Rodriguez,13,"Data Analytics, Figma, Illustrator, Creativity, Web Design, Scrum, Photoshop, Typography",Bachelors,Graphic Designer
+Ethan Williams,10,"Deep Learning, Communication, Statistics, SQL, PyTorch, Onboarding, Data Visualization",Bachelors,Data Scientist
+Bob Miller,8,"Data Analytics, Stakeholder Management, Algorithms, Leadership, User Stories, Product Lifecycle, C++, Product Roadmap, Market Research",Bachelors,Product Manager
+Bob Martinez,5,"Customer Relationship Management, Pandas, R, Python, Sales Pitch, PyTorch, Data Visualization",Bachelors,Data Scientist
+Hannah Williams,14,"Deep Learning, User Stories, Statistics, SQL, Agile, Product Roadmap, Market Research",Masters,Product Manager
+Hannah Jones,5,"Figma, Visual Arts, Illustrator, Java, Creativity, Web Design, Adobe Creative Suite, Data Structures, InDesign, Photoshop",Bachelors,Graphic Designer
+Jane Anderson,7,"Marketing, Deep Learning, Statistics, Python, SQL, NumPy, Sales Pitch, PyTorch, TensorFlow, Data Visualization",High School,Data Scientist
+Hannah Rodriguez,3,"Data Analytics, Employee Relations, Conflict Resolution, Performance Management, Communication, Product Roadmap, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Michael Smith,9,"Deep Learning, Pandas, R, NLP, Statistics, SQL, Machine Learning, Negotiation, Cold Calling",Bachelors,Data Scientist
+Fiona Garcia,12,"Marketing, Lead Generation, Algorithms, Communication, Sales Pitch, Salesforce, React, Negotiation, Cold Calling",Bachelors,Sales Representative
+Hannah Martinez,7,"UI/UX, Visual Arts, Illustrator, Conflict Resolution, Creativity, Web Design, Recruiting, Adobe Creative Suite, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Michael Garcia,8,"Marketing, CRM, Typography, Customer Relationship Management, Lead Generation, Creativity, Sales Pitch, Cold Calling",Bachelors,Sales Representative
+George Williams,8,"Git, Customer Relationship Management, Algorithms, Java, C++, Sales Pitch, SQL, Node.js, Data Structures",Bachelors,Software Engineer
+Fiona Smith,3,"Marketing, CRM, Customer Relationship Management, Performance Management, Sales Pitch, Talent Acquisition, Cold Calling",Bachelors,Sales Representative
+John Garcia,15,"Illustrator, Algorithms, C++, JavaScript, HTML, Python, Adobe Creative Suite, SQL, Node.js, React, Data Structures",Bachelors,Software Engineer
+Ethan Davis,1,"Git, Employee Relations, Performance Management, Communication, SQL, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Alice Garcia,14,"Marketing, Customer Relationship Management, Communication, Sales Pitch, Agile, Salesforce, Market Research, Negotiation",Masters,Sales Representative
+Jane Williams,3,"Data Analytics, Leadership, User Stories, SQL, Agile, Product Roadmap, Node.js, Data Structures, Scrum",Bachelors,Product Manager
+Sarah Davis,13,"Marketing, Customer Relationship Management, Lead Generation, Performance Management, Communication, Sales Pitch, Salesforce, Onboarding, Negotiation, Cold Calling",Bachelors,Sales Representative
+Jane Smith,3,"Git, CSS, Leadership, JavaScript, User Stories, Docker, React, Data Structures",Bachelors,Software Engineer
+Hannah Jones,9,"Figma, Visual Arts, Performance Management, Web Design, InDesign, Photoshop, Onboarding",Associate Degree,Graphic Designer
+Ethan Garcia,3,"Marketing, CRM, Lead Generation, Communication, Sales Pitch, Recruiting, Cold Calling",Masters,Sales Representative
+Hannah Johnson,10,"UI/UX, Employee Relations, Conflict Resolution, Creativity, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Alice Jones,5,"UI/UX, Figma, Illustrator, Performance Management, Recruiting, InDesign, Typography",Masters,Graphic Designer
+George Johnson,15,"Marketing, Figma, Customer Relationship Management, Lead Generation, Illustrator, Communication, Sales Pitch, Salesforce, Negotiation",PhD,Sales Representative
+Jane Martinez,3,"CSS, Java, C++, JavaScript, HTML, Python, Node.js, Product Roadmap, Data Structures, Market Research",PhD,Software Engineer
+Sarah Martinez,2,"NLP, C++, Python, Docker, PyTorch, Machine Learning, TensorFlow",Associate Degree,Data Scientist
+John Smith,6,"UI/UX, Data Analytics, Figma, Visual Arts, Creativity, Web Design, Adobe Creative Suite, Scrum, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Diana Davis,4,"Employee Relations, Conflict Resolution, CSS, Performance Management, Algorithms, Recruiting, Communication, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Diana Davis,5,"UI/UX, Figma, Stakeholder Management, User Stories, Product Lifecycle, SQL, Product Roadmap, Market Research, Scrum",PhD,Product Manager
+Fiona Williams,1,"Lead Generation, Algorithms, HTML, Sales Pitch, Docker, SQL, React",Bachelors,Software Engineer
+Michael Anderson,5,"Employee Relations, Conflict Resolution, Performance Management, Communication, Data Structures, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",High School,HR Manager
+Michael Rodriguez,8,"UI/UX, Deep Learning, Figma, Visual Arts, Illustrator, R, Creativity, Web Design, Adobe Creative Suite, InDesign, Typography",Bachelors,Graphic Designer
+Jane Brown,13,"UI/UX, Visual Arts, Illustrator, Web Design, Recruiting, InDesign, Photoshop, Talent Acquisition",Associate Degree,Graphic Designer
+Bob Brown,4,"Marketing, Deep Learning, Pandas, Statistics, Python, SQL, NumPy, Salesforce, Machine Learning, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Ethan Martinez,3,"Marketing, CRM, Lead Generation, Communication, Python, NumPy, Salesforce, Negotiation",Masters,Sales Representative
+Emily Jones,13,"C++, JavaScript, HTML, Python, Node.js, SQL, NumPy, Data Structures",Bachelors,Software Engineer
+Emily Martinez,7,"Marketing, UI/UX, Visual Arts, Illustrator, Creativity, Web Design, Communication, Adobe Creative Suite, Photoshop",Bachelors,Graphic Designer
+John Anderson,13,"Marketing, Customer Relationship Management, Stakeholder Management, Lead Generation, Product Roadmap, Salesforce, Negotiation",Bachelors,Sales Representative
+Diana Martinez,1,"CRM, Customer Relationship Management, Lead Generation, Conflict Resolution, Communication, Sales Pitch, Salesforce, Onboarding, Negotiation, Cold Calling",Bachelors,Sales Representative
+Emily Smith,7,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Sales Pitch, Negotiation",Bachelors,Graphic Designer
+George Miller,2,"Deep Learning, Communication, Statistics, SQL, Talent Acquisition, PyTorch, Data Visualization",Associate Degree,Data Scientist
+Jane Miller,9,"C++, Creativity, HTML, Python, Adobe Creative Suite, SQL, React",Bachelors,Software Engineer
+Fiona Rodriguez,2,"CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, SQL, Product Roadmap, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+John Williams,11,"Conflict Resolution, Employee Relations, Performance Management, C++, Communication, Docker, Talent Acquisition, Onboarding, Recruiting",Bachelors,HR Manager
+Sarah Johnson,9,"Data Analytics, Algorithms, CSS, C++, Python, Node.js, SQL, React, Data Structures",Bachelors,Software Engineer
+Fiona Anderson,4,"Git, UI/UX, Figma, Visual Arts, Illustrator, Creativity, Web Design, HTML, Adobe Creative Suite, InDesign, Photoshop",Bachelors,Graphic Designer
+Charlie Jones,11,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Salesforce, PyTorch, TensorFlow, Negotiation, Cold Calling",Bachelors,Sales Representative
+John Williams,10,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Salesforce, Data Visualization, PyTorch, Negotiation, Cold Calling",Bachelors,Sales Representative
+Hannah Anderson,3,"Data Analytics, Deep Learning, Leadership, User Stories, Product Lifecycle, Python, SQL, Agile, Product Roadmap, Scrum",Masters,Product Manager
+John Anderson,7,"Deep Learning, R, NLP, Communication, Statistics, SQL, NumPy, HR Policies, Machine Learning, TensorFlow, Data Visualization",Associate Degree,Data Scientist
+George Rodriguez,8,"Employee Relations, Performance Management, Communication, Scrum, Product Roadmap, Onboarding, Talent Acquisition",Associate Degree,HR Manager
+Charlie Williams,11,"UI/UX, Figma, Visual Arts, Illustrator, NLP, Creativity, Adobe Creative Suite, Machine Learning, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Fiona Johnson,2,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Recruiting, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Bob Jones,10,"Data Analytics, Stakeholder Management, R, User Stories, SQL, Agile, Product Roadmap, Market Research, TensorFlow, Scrum",Bachelors,Product Manager
+Sarah Martinez,3,"UI/UX, Conflict Resolution, Creativity, Web Design, Adobe Creative Suite, InDesign, Photoshop, Onboarding, Typography",PhD,Graphic Designer
+Ethan Miller,14,"Customer Relationship Management, Illustrator, Communication, Sales Pitch, Salesforce, InDesign, Negotiation, Cold Calling",High School,Sales Representative
+Hannah Smith,1,"Data Analytics, Stakeholder Management, Algorithms, Leadership, User Stories, Product Lifecycle, Python, Agile, Product Roadmap, Market Research, Scrum",Masters,Product Manager
+Charlie Johnson,15,"Deep Learning, Customer Relationship Management, Pandas, NLP, Statistics, Sales Pitch, NumPy, PyTorch, Machine Learning, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Fiona Smith,3,"Employee Relations, Performance Management, Web Design, Communication, Adobe Creative Suite, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Ethan Anderson,5,"Stakeholder Management, Employee Relations, Conflict Resolution, Leadership, Communication, Onboarding, Recruiting",Masters,HR Manager
+Alice Davis,11,"Deep Learning, Stakeholder Management, NLP, Python, Statistics, Market Research, Data Visualization",High School,Data Scientist
+Bob Smith,1,"Marketing, CRM, Customer Relationship Management, Lead Generation, User Stories, Sales Pitch, Scrum, Negotiation, Cold Calling",Bachelors,Sales Representative
+Bob Wilson,5,"Pandas, NLP, Communication, Statistics, Python, SQL, Recruiting, PyTorch, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+Alice Johnson,1,"Marketing, Customer Relationship Management, Lead Generation, Employee Relations, Conflict Resolution, Communication, Cold Calling",Bachelors,Sales Representative
+Bob Anderson,3,"Git, Data Analytics, Stakeholder Management, Algorithms, User Stories, Product Lifecycle, SQL, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Jane Garcia,1,"Marketing, CRM, Typography, Lead Generation, Communication, Sales Pitch, Salesforce, Photoshop, Negotiation, Cold Calling",Bachelors,Sales Representative
+Michael Williams,14,"Git, CSS, Java, NLP, JavaScript, Python, Docker, Node.js, Data Visualization",Bachelors,Software Engineer
+Hannah Johnson,0,"Employee Relations, Conflict Resolution, Pandas, Performance Management, Communication, Python, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Emily Johnson,1,"Figma, Visual Arts, Illustrator, Creativity, Web Design, Recruiting, Adobe Creative Suite, InDesign, Photoshop, Onboarding, Typography",Bachelors,Graphic Designer
+Fiona Jones,9,"Employee Relations, Conflict Resolution, CSS, Performance Management, C++, Onboarding, Recruiting",Bachelors,HR Manager
+John Williams,8,"Marketing, CRM, Customer Relationship Management, Stakeholder Management, Communication, Sales Pitch, Agile, Salesforce, Cold Calling",Masters,Sales Representative
+Diana Garcia,4,"Cold Calling, Conflict Resolution, Employee Relations, Performance Management, Onboarding, Negotiation, Recruiting",Masters,HR Manager
+Emily Johnson,12,"Deep Learning, R, NLP, Statistics, Python, SQL, Docker, PyTorch, Machine Learning, TensorFlow",Masters,Data Scientist
+Alice Wilson,0,"UI/UX, Visual Arts, Conflict Resolution, Employee Relations, Communication, HR Policies, Onboarding, Talent Acquisition",Masters,HR Manager
+Bob Martinez,1,"Data Analytics, Stakeholder Management, Lead Generation, Product Roadmap, Market Research, Negotiation, Scrum",Bachelors,Product Manager
+Alice Wilson,0,"Typography, InDesign, R, NLP, Statistics, Python, SQL, Machine Learning, Data Visualization",Bachelors,Data Scientist
+George Brown,8,"UI/UX, Pandas, InDesign, R, NLP, Python, Machine Learning, TensorFlow, Data Visualization",High School,Data Scientist
+Charlie Wilson,5,"Data Analytics, Employee Relations, Conflict Resolution, Leadership, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Alice Smith,14,"Data Analytics, Stakeholder Management, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, InDesign, Photoshop, Scrum",Bachelors,Product Manager
+David Anderson,14,"Data Analytics, Stakeholder Management, Leadership, Agile, Product Roadmap, Salesforce, Market Research, Negotiation, Scrum",Bachelors,Product Manager
+Bob Wilson,15,"Visual Arts, Employee Relations, Conflict Resolution, Illustrator, Performance Management, Communication, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Diana Wilson,15,"Marketing, Deep Learning, Pandas, R, SQL, NumPy, PyTorch, Machine Learning, Negotiation",Bachelors,Data Scientist
+Alice Davis,5,"Marketing, CRM, Customer Relationship Management, Lead Generation, Creativity, Salesforce, InDesign, Negotiation",Bachelors,Sales Representative
+Jane Garcia,10,"Marketing, CRM, Typography, Customer Relationship Management, Web Design, Communication, Sales Pitch, Cold Calling",Bachelors,Sales Representative
+Emily Rodriguez,2,"Data Analytics, Conflict Resolution, Employee Relations, Performance Management, Communication, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",High School,HR Manager
+Hannah Jones,5,"Visual Arts, C++, Creativity, HTML, Adobe Creative Suite, InDesign, Typography",PhD,Graphic Designer
+Ethan Jones,2,"Marketing, UI/UX, Figma, Creativity, Adobe Creative Suite, InDesign, Photoshop, Cold Calling",Masters,Graphic Designer
+Fiona Anderson,7,"UI/UX, CRM, Lead Generation, Creativity, Communication, Sales Pitch, Negotiation, Cold Calling",Bachelors,Sales Representative
+Sarah Garcia,7,"Lead Generation, Algorithms, Java, HTML, Sales Pitch, Docker, SQL, Node.js",Masters,Software Engineer
+George Anderson,13,"Deep Learning, Pandas, CSS, Python, Statistics, NumPy, Data Structures, Data Visualization",Bachelors,Data Scientist
+Hannah Jones,8,"Figma, Conflict Resolution, Employee Relations, Illustrator, HR Policies, Onboarding, Recruiting",PhD,HR Manager
+Emily Anderson,1,"Lead Generation, Employee Relations, Conflict Resolution, Performance Management, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",PhD,HR Manager
+Charlie Anderson,15,"Data Analytics, Stakeholder Management, Conflict Resolution, Leadership, Product Roadmap, HR Policies, Market Research, Scrum",Bachelors,Product Manager
+Alice Brown,6,"Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, Sales Pitch, HR Policies, Negotiation, Talent Acquisition",Bachelors,HR Manager
+Bob Jones,13,"R, JavaScript, Statistics, Python, SQL, PyTorch, Machine Learning",Bachelors,Data Scientist
+Ethan Rodriguez,8,"Data Analytics, Stakeholder Management, CSS, Leadership, User Stories, Product Lifecycle, SQL, Agile, Node.js",Bachelors,Product Manager
+George Miller,11,"Marketing, Git, CRM, Lead Generation, Java, Communication, Sales Pitch, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Diana Anderson,14,"Git, Pandas, CSS, JavaScript, HTML, Docker, Node.js, SQL, React, Data Structures, TensorFlow",Bachelors,Software Engineer
+Emily Johnson,12,"Data Analytics, Stakeholder Management, Leadership, Agile, Product Roadmap, Onboarding, Recruiting",High School,Product Manager
+Sarah Williams,0,"Deep Learning, R, Web Design, Statistics, Adobe Creative Suite, SQL, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+Hannah Martinez,0,"UI/UX, Figma, Illustrator, Performance Management, Creativity, Web Design, Adobe Creative Suite, Talent Acquisition, InDesign, Typography",Bachelors,Graphic Designer
+Sarah Smith,2,"Stakeholder Management, Conflict Resolution, Employee Relations, SQL, Agile, Market Research, Scrum",Bachelors,Product Manager
+Jane Johnson,14,"CRM, Customer Relationship Management, Lead Generation, Java, Sales Pitch, Docker, Salesforce, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Hannah Johnson,2,"Marketing, Figma, Lead Generation, Web Design, Communication, Salesforce, Cold Calling",Masters,Sales Representative
+Ethan Wilson,2,"Conflict Resolution, Employee Relations, User Stories, Communication, Market Research, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Emily Rodriguez,2,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Web Design, Adobe Creative Suite, Python, Data Visualization, InDesign, Typography",Bachelors,Graphic Designer
+Alice Martinez,11,"Employee Relations, Conflict Resolution, Performance Management, NLP, R, Communication, HR Policies, Talent Acquisition",Bachelors,HR Manager
+David Williams,13,"Employee Relations, Conflict Resolution, Performance Management, Web Design, Communication, HR Policies, InDesign, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Hannah Anderson,9,"Cold Calling, Lead Generation, Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+John Johnson,4,"UI/UX, Visual Arts, Illustrator, Web Design, Communication, Adobe Creative Suite, InDesign, Photoshop, Onboarding",Bachelors,Graphic Designer
+David Brown,12,"UI/UX, Figma, Visual Arts, Stakeholder Management, Illustrator, Web Design, Adobe Creative Suite, Agile, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Charlie Johnson,14,"Conflict Resolution, Employee Relations, Performance Management, NLP, Communication, Recruiting, Statistics, HR Policies, Onboarding, Talent Acquisition",High School,HR Manager
+Emily Anderson,2,"Typography, Employee Relations, Conflict Resolution, Performance Management, Communication, Recruiting, HR Policies, InDesign, Onboarding, Talent Acquisition",Bachelors,HR Manager
+John Smith,7,"Marketing, CRM, Lead Generation, NLP, Communication, NumPy, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Charlie Anderson,9,"Git, Java, JavaScript, Python, HR Policies, Data Structures, Recruiting",Masters,Software Engineer
+Emily Rodriguez,7,"Deep Learning, R, Communication, Python, Statistics, Machine Learning, Negotiation",Associate Degree,Data Scientist
+Alice Martinez,1,"Git, Lead Generation, Algorithms, CSS, JavaScript, HTML, Python, Docker, Data Structures, Negotiation",Bachelors,Software Engineer
+John Rodriguez,4,"Deep Learning, Stakeholder Management, Leadership, Product Lifecycle, SQL, Machine Learning, Market Research, Scrum",PhD,Product Manager
+Diana Brown,4,"Data Analytics, Stakeholder Management, Leadership, User Stories, Python, SQL, Agile, Product Roadmap, Market Research, Scrum",PhD,Product Manager
+Diana Miller,12,"UI/UX, Figma, Employee Relations, Performance Management, Web Design, Adobe Creative Suite, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+John Miller,2,"Java, C++, JavaScript, Communication, Python, Docker, React, Cold Calling",Bachelors,Software Engineer
+Bob Williams,13,"Marketing, Customer Relationship Management, Lead Generation, R, Communication, Sales Pitch, NumPy, Salesforce, Negotiation",Bachelors,Sales Representative
+Diana Martinez,15,"Conflict Resolution, Employee Relations, CSS, Performance Management, JavaScript, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Diana Miller,12,"Stakeholder Management, R, Leadership, Statistics, SQL, Product Roadmap, Scrum",Bachelors,Product Manager
+George Brown,7,"CRM, Pandas, R, Communication, Python, SQL, NumPy, PyTorch, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+George Anderson,9,"Deep Learning, Pandas, R, NLP, User Stories, SQL, NumPy, Scrum, PyTorch, Data Visualization",Bachelors,Data Scientist
+Emily Davis,1,"Employee Relations, Conflict Resolution, Algorithms, Performance Management, Java, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+David Williams,9,"Marketing, UI/UX, CRM, Visual Arts, Lead Generation, Communication, Sales Pitch, Salesforce",PhD,Sales Representative
+Bob Brown,0,"UI/UX, Conflict Resolution, Employee Relations, Performance Management, Communication, Talent Acquisition, HR Policies, InDesign, Onboarding, Recruiting",Associate Degree,HR Manager
+Fiona Anderson,13,"Git, JavaScript, Data Structures, HTML, Docker, SQL, HR Policies, React, Recruiting",Associate Degree,Software Engineer
+David Jones,13,"UI/UX, Figma, Illustrator, Creativity, Web Design, Communication, InDesign, Negotiation, Typography",Masters,Graphic Designer
+Hannah Garcia,6,"JavaScript, HTML, Python, Docker, SQL, Communication, Salesforce, Data Structures",Bachelors,Software Engineer
+Hannah Anderson,10,"Cold Calling, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Sales Pitch, SQL, Agile, Market Research, Scrum",Bachelors,Product Manager
+Sarah Williams,3,"Marketing, Customer Relationship Management, Pandas, R, NLP, Statistics, Python, PyTorch, Data Visualization",Bachelors,Data Scientist
+Bob Davis,9,"Conflict Resolution, User Stories, Communication, Recruiting, SQL, HR Policies, Talent Acquisition",Associate Degree,HR Manager
+Ethan Davis,2,"Stakeholder Management, Pandas, Statistics, Python, SQL, Product Roadmap, PyTorch, Machine Learning, TensorFlow",Bachelors,Data Scientist
+Alice Garcia,2,"Marketing, CRM, Pandas, R, NLP, Python, Statistics, SQL, NumPy, TensorFlow, Data Visualization",Masters,Data Scientist
+Diana Miller,12,"Conflict Resolution, Employee Relations, Performance Management, C++, Communication, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+George Jones,14,"UI/UX, Figma, Illustrator, InDesign, Photoshop, Onboarding, Recruiting",Masters,Graphic Designer
+Hannah Wilson,10,"Figma, Visual Arts, Creativity, Web Design, Adobe Creative Suite, Sales Pitch, Negotiation, Typography",Bachelors,Graphic Designer
+Fiona Johnson,3,"Employee Relations, Java, Communication, Recruiting, Docker, HR Policies, Onboarding, Talent Acquisition",High School,HR Manager
+Michael Davis,0,"Conflict Resolution, Pandas, R, Talent Acquisition, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Charlie Martinez,2,"Algorithms, CSS, NLP, HTML, SQL, Node.js, TensorFlow",Bachelors,Software Engineer
+Jane Davis,7,"Data Analytics, Customer Relationship Management, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Communication, SQL, Agile, Product Roadmap, Market Research",Associate Degree,Product Manager
+Fiona Martinez,13,"Conflict Resolution, Performance Management, Communication, Recruiting, HR Policies, Onboarding, Negotiation, Talent Acquisition",Masters,HR Manager
+Sarah Wilson,8,"Git, Lead Generation, Algorithms, JavaScript, Python, Node.js, Data Structures, Cold Calling",Bachelors,Software Engineer
+Diana Wilson,7,"UI/UX, Algorithms, C++, JavaScript, Python, React, Data Structures, Typography",Masters,Software Engineer
+Hannah Rodriguez,5,"Visual Arts, Employee Relations, Conflict Resolution, Performance Management, Communication, HR Policies, Photoshop, Onboarding, Recruiting",Bachelors,HR Manager
+John Brown,12,"Marketing, CSS, HTML, SQL, Node.js, React, Cold Calling",Bachelors,Software Engineer
+Michael Martinez,14,"Algorithms, Java, SQL, Node.js, NumPy, PyTorch, React",Bachelors,Software Engineer
+David Johnson,15,"Algorithms, CSS, Java, Leadership, JavaScript, HTML, Docker, React, Scrum",Associate Degree,Software Engineer
+Sarah Garcia,6,"Cold Calling, Conflict Resolution, Employee Relations, Performance Management, Communication, Salesforce, HR Policies, Talent Acquisition",Masters,HR Manager
+Emily Miller,9,"Figma, Visual Arts, Conflict Resolution, Employee Relations, Performance Management, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Diana Johnson,6,"Illustrator, Pandas, Statistics, Python, SQL, NumPy, PyTorch, Machine Learning, Photoshop, TensorFlow",Masters,Data Scientist
+Charlie Wilson,9,"Illustrator, Algorithms, C++, SQL, Node.js, React, Typography",Masters,Software Engineer
+Charlie Wilson,5,"Customer Relationship Management, R, Communication, Sales Pitch, Machine Learning, Negotiation, Cold Calling",Masters,Sales Representative
+Sarah Smith,5,"Git, Stakeholder Management, Algorithms, Java, JavaScript, HTML, Python, Node.js, Data Structures, Scrum",Masters,Software Engineer
+Sarah Smith,8,"Data Analytics, R, Leadership, User Stories, Product Lifecycle, Python, Agile, Product Roadmap, Market Research",Bachelors,Product Manager
+Ethan Garcia,15,"Lead Generation, Conflict Resolution, Performance Management, Recruiting, Communication, Sales Pitch, HR Policies, Onboarding, Talent Acquisition",Associate Degree,HR Manager
+George Miller,7,"Pandas, CSS, Node.js, NumPy, Machine Learning, TensorFlow, Data Visualization",PhD,Data Scientist
+Emily Rodriguez,7,"Git, Customer Relationship Management, Lead Generation, Java, JavaScript, HTML, Python, Node.js, Data Structures",Associate Degree,Software Engineer
+David Wilson,10,"Marketing, CRM, Figma, Lead Generation, Communication, Sales Pitch, Salesforce, Photoshop, Negotiation, Cold Calling",Bachelors,Sales Representative
+Bob Smith,6,"Employee Relations, Performance Management, Communication, Recruiting, SQL, HR Policies, TensorFlow, Onboarding, Talent Acquisition",Masters,HR Manager
+Diana Wilson,9,"Conflict Resolution, Employee Relations, Performance Management, Web Design, Communication, Adobe Creative Suite, Talent Acquisition, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+John Miller,1,"Marketing, UI/UX, CRM, Customer Relationship Management, Lead Generation, Web Design, Negotiation, Cold Calling",High School,Sales Representative
+Michael Jones,14,"Git, Illustrator, Algorithms, Java, Docker, Node.js, SQL, Data Structures, InDesign",Bachelors,Software Engineer
+Diana Martinez,5,"Employee Relations, Conflict Resolution, Performance Management, Leadership, Communication, Talent Acquisition, Product Roadmap, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Sarah Garcia,5,"Marketing, CRM, Customer Relationship Management, Lead Generation, Illustrator, Creativity, Communication, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Jane Davis,7,"Visual Arts, Pandas, R, NLP, Creativity, Python, TensorFlow",Bachelors,Data Scientist
+Ethan Rodriguez,4,"Marketing, CRM, Deep Learning, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Python, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+David Anderson,0,"Performance Management, C++, Communication, Data Structures, HR Policies, Onboarding, Talent Acquisition",Masters,HR Manager
+Bob Brown,9,"Data Analytics, Stakeholder Management, Algorithms, Leadership, User Stories, Product Lifecycle, Agile, Product Roadmap, React, Market Research",Bachelors,Product Manager
+Ethan Anderson,11,"Typography, Stakeholder Management, InDesign, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Fiona Anderson,8,"Conflict Resolution, Algorithms, CSS, Employee Relations, HTML, Python, Node.js",High School,Software Engineer
+Sarah Jones,11,"Employee Relations, Conflict Resolution, Performance Management, Communication, Adobe Creative Suite, Talent Acquisition, HR Policies, Photoshop, Onboarding, Recruiting",Masters,HR Manager
+Hannah Davis,11,"Data Analytics, Leadership, Product Lifecycle, SQL, Agile, Product Roadmap, Machine Learning",Masters,Product Manager
+Michael Smith,13,"UI/UX, Creativity, HTML, Adobe Creative Suite, Docker, Photoshop, Typography",Associate Degree,Graphic Designer
+Ethan Garcia,12,"Algorithms, Java, JavaScript, Creativity, HTML, Python, Docker, Node.js, Data Structures, React, Photoshop",Masters,Software Engineer
+Michael Wilson,5,"Stakeholder Management, User Stories, Product Lifecycle, Web Design, Product Roadmap, Market Research, Typography",Masters,Product Manager
+John Anderson,12,"Deep Learning, Pandas, R, SQL, NumPy, HR Policies, Recruiting",Bachelors,Data Scientist
+George Brown,7,"Git, Employee Relations, C++, JavaScript, HTML, Python, Docker, Node.js, SQL, Data Structures, Recruiting",Bachelors,Software Engineer
+David Anderson,8,"Conflict Resolution, Pandas, R, NLP, Statistics, Onboarding, SQL, NumPy, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Fiona Smith,2,"Algorithms, CSS, Java, JavaScript, HTML, Communication, Docker, HR Policies, Data Structures",Bachelors,Software Engineer
+Hannah Brown,0,"UI/UX, Cold Calling, Figma, Creativity, Web Design, Communication, Adobe Creative Suite, Photoshop, Typography",Bachelors,Graphic Designer
+Fiona Anderson,10,"Deep Learning, Pandas, Performance Management, Python, Statistics, Onboarding, TensorFlow",Bachelors,Data Scientist
+Hannah Johnson,8,"Data Analytics, Stakeholder Management, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, NumPy, PyTorch, Market Research, Scrum",Masters,Product Manager
+Bob Miller,13,"Deep Learning, Pandas, R, Communication, Statistics, Python, SQL, NumPy, Onboarding, TensorFlow",Bachelors,Data Scientist
+Ethan Williams,2,"UI/UX, Visual Arts, Stakeholder Management, Illustrator, Product Lifecycle, Web Design, InDesign, Photoshop",Masters,Graphic Designer
+Sarah Martinez,7,"Data Analytics, Deep Learning, R, NLP, Leadership, Statistics, TensorFlow, Data Visualization",Bachelors,Data Scientist
+John Smith,5,"Marketing, CRM, Customer Relationship Management, Communication, Sales Pitch, SQL, Salesforce, TensorFlow, Negotiation, Cold Calling",Bachelors,Sales Representative
+Diana Martinez,7,"Data Analytics, Algorithms, Java, JavaScript, User Stories, Docker, Node.js, React",PhD,Software Engineer
+Ethan Anderson,13,"Illustrator, Creativity, Web Design, Adobe Creative Suite, SQL, React, Photoshop",PhD,Graphic Designer
+Bob Miller,0,"Typography, Conflict Resolution, Employee Relations, Illustrator, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Diana Johnson,2,"Deep Learning, R, Product Lifecycle, Statistics, Python, SQL, NumPy, PyTorch, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Fiona Martinez,9,"UI/UX, Pandas, InDesign, NLP, Python, Statistics, SQL, NumPy, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+David Martinez,5,"Marketing, Customer Relationship Management, Conflict Resolution, Employee Relations, Performance Management, Recruiting, HR Policies, Talent Acquisition",Masters,HR Manager
+George Wilson,7,"Deep Learning, Stakeholder Management, Pandas, NLP, SQL, Scrum, Machine Learning, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Sarah Johnson,6,"Performance Management, User Stories, Product Lifecycle, SQL, Agile, HR Policies, Market Research, Scrum",Bachelors,Product Manager
+Hannah Martinez,6,"Marketing, CRM, Customer Relationship Management, Leadership, Product Lifecycle, Communication, Cold Calling",Bachelors,Sales Representative
+Diana Anderson,15,"Employee Relations, Conflict Resolution, Communication, Sales Pitch, Talent Acquisition, HR Policies, Onboarding, Negotiation, Recruiting",Bachelors,HR Manager
+Diana Brown,12,"Cold Calling, Visual Arts, Lead Generation, Illustrator, Adobe Creative Suite, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+George Brown,5,"UI/UX, Illustrator, Pandas, NLP, Python, Statistics, NumPy, Data Visualization",Bachelors,Data Scientist
+Alice Rodriguez,2,"Git, Conflict Resolution, Algorithms, CSS, C++, Communication, Python, Docker, Node.js, SQL",Bachelors,Software Engineer
+Ethan Wilson,6,"UI/UX, Figma, Visual Arts, Lead Generation, Illustrator, Creativity, Web Design, Adobe Creative Suite, Photoshop, Negotiation, Typography",Bachelors,Graphic Designer
+Jane Smith,10,"Marketing, Pandas, R, Statistics, SQL, NumPy, PyTorch, Machine Learning, TensorFlow, Cold Calling",Masters,Data Scientist
+George Johnson,1,"Deep Learning, Pandas, R, Python, Statistics, SQL, PyTorch, React, Data Visualization",Bachelors,Data Scientist
+Emily Jones,13,"CRM, Customer Relationship Management, Lead Generation, Performance Management, Sales Pitch, Salesforce, Recruiting",Bachelors,Sales Representative
+Bob Johnson,0,"Marketing, CRM, Customer Relationship Management, R, Communication, Sales Pitch, SQL, Salesforce, Negotiation, Cold Calling",PhD,Sales Representative
+David Martinez,3,"UI/UX, Stakeholder Management, Leadership, User Stories, SQL, Agile, Product Roadmap, InDesign, Scrum",Masters,Product Manager
+Bob Anderson,7,"Git, Algorithms, Java, JavaScript, User Stories, HTML, Docker, SQL, Node.js, React, Market Research",Bachelors,Software Engineer
+Charlie Martinez,2,"Employee Relations, Conflict Resolution, Performance Management, Communication, Data Structures, SQL, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Charlie Miller,11,"Marketing, CRM, Lead Generation, Employee Relations, Performance Management, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Hannah Martinez,13,"Cold Calling, Conflict Resolution, Employee Relations, Performance Management, Recruiting, HR Policies, Onboarding, Negotiation, Talent Acquisition",Bachelors,HR Manager
+Diana Anderson,8,"Typography, Employee Relations, Conflict Resolution, Illustrator, Performance Management, Talent Acquisition, HR Policies, Recruiting",Masters,HR Manager
+George Davis,10,"Employee Relations, Conflict Resolution, Performance Management, Communication, HTML, React, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Sarah Garcia,3,"Figma, Visual Arts, Illustrator, Creativity, Communication, InDesign, Photoshop, Talent Acquisition",Bachelors,Graphic Designer
+Jane Brown,11,"Algorithms, Pandas, Java, C++, Python, Node.js, SQL, React, TensorFlow",Bachelors,Software Engineer
+Emily Anderson,13,"Data Analytics, Algorithms, Java, C++, HTML, SQL, Node.js, Product Roadmap, React, Data Structures",Bachelors,Software Engineer
+Michael Smith,4,"Cold Calling, Visual Arts, Illustrator, Creativity, Web Design, Communication, Adobe Creative Suite, InDesign, Typography",Bachelors,Graphic Designer
+Michael Smith,4,"Deep Learning, Pandas, R, NLP, User Stories, Python, SQL",Bachelors,Data Scientist
+David Brown,10,"Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, Salesforce, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Emily Williams,6,"Visual Arts, Conflict Resolution, Employee Relations, Illustrator, Performance Management, Communication, Onboarding, Talent Acquisition",Masters,HR Manager
+Alice Garcia,12,"Data Analytics, Algorithms, JavaScript, Python, Node.js, Product Roadmap, Data Structures",High School,Software Engineer
+John Wilson,0,"Pandas, R, NLP, Python, Statistics, NumPy, PyTorch, Market Research, TensorFlow, Scrum",Masters,Data Scientist
+George Anderson,1,"Conflict Resolution, Performance Management, Communication, Docker, Data Structures, Onboarding, Talent Acquisition",Masters,HR Manager
+Jane Johnson,3,"Conflict Resolution, Employee Relations, Algorithms, Performance Management, Recruiting, Data Structures, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+John Williams,11,"Deep Learning, Stakeholder Management, Pandas, Python, Statistics, SQL, PyTorch, Market Research, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+Emily Garcia,11,"Marketing, Lead Generation, Communication, Sales Pitch, Recruiting, Salesforce, Onboarding, Negotiation, Cold Calling",Masters,Sales Representative
+George Davis,14,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Recruiting, Salesforce, HR Policies, Negotiation, Cold Calling",Bachelors,Sales Representative
+Charlie Miller,0,"Figma, Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, HR Policies, InDesign, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Michael Garcia,15,"Git, UI/UX, Figma, Visual Arts, Illustrator, JavaScript, Creativity, Adobe Creative Suite, InDesign, Typography",Masters,Graphic Designer
+Emily Garcia,0,"UI/UX, Visual Arts, Illustrator, JavaScript, Creativity, Web Design, Docker, InDesign, Typography",Bachelors,Graphic Designer
+John Williams,8,"R, NLP, Creativity, Statistics, Adobe Creative Suite, SQL, PyTorch, Machine Learning",Bachelors,Data Scientist
+Charlie Martinez,15,"Git, Conflict Resolution, Algorithms, CSS, Employee Relations, C++, Python, Docker, Node.js, SQL",Associate Degree,Software Engineer
+Ethan Wilson,15,"Conflict Resolution, Employee Relations, Performance Management, Leadership, Communication, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+David Miller,9,"Conflict Resolution, Employee Relations, Performance Management, Recruiting, Communication, SQL, Product Roadmap, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Diana Garcia,0,"Marketing, CRM, Customer Relationship Management, Lead Generation, Algorithms, Communication, Sales Pitch, HTML, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+John Garcia,13,"Stakeholder Management, Conflict Resolution, Employee Relations, Performance Management, User Stories, Talent Acquisition, Onboarding, Recruiting",Bachelors,HR Manager
+David Davis,15,"Employee Relations, Conflict Resolution, Communication, Agile, Talent Acquisition, Product Roadmap, HR Policies, Recruiting",Bachelors,HR Manager
+George Martinez,14,"Git, Deep Learning, Java, C++, JavaScript, NLP, HTML, Docker, SQL, React, Data Structures",Masters,Software Engineer
+Bob Davis,10,"Git, UI/UX, Java, Python, SQL, Node.js, React, Data Structures, Photoshop",Masters,Software Engineer
+Jane Smith,7,"Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, SQL, HR Policies, Machine Learning, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Alice Rodriguez,4,"Illustrator, CSS, Web Design, Node.js, InDesign, Photoshop, Typography",Associate Degree,Graphic Designer
+John Anderson,10,"Figma, Visual Arts, Creativity, Adobe Creative Suite, SQL, NumPy, Typography",Bachelors,Graphic Designer
+Sarah Wilson,6,"Deep Learning, Statistics, Python, SQL, Market Research, Data Visualization",Masters,Data Scientist
+Bob Garcia,7,"Deep Learning, Figma, NLP, Creativity, Python, Statistics, TensorFlow, Data Visualization",PhD,Data Scientist
+Sarah Johnson,1,"Employee Relations, Illustrator, Creativity, Communication, HR Policies, Onboarding, Talent Acquisition",PhD,HR Manager
+David Jones,0,"Deep Learning, Conflict Resolution, R, Statistics, Python, Machine Learning, Onboarding",High School,Data Scientist
+Alice Johnson,15,"UI/UX, Figma, Illustrator, C++, Creativity, Web Design, Adobe Creative Suite, Python, InDesign, Photoshop",Bachelors,Graphic Designer
+Emily Martinez,9,"R, Communication, SQL, NumPy, PyTorch, HR Policies, Machine Learning, Data Visualization",Bachelors,Data Scientist
+Hannah Johnson,6,"Pandas, NLP, User Stories, Python, SQL, TensorFlow",Masters,Data Scientist
+Alice Anderson,14,"Employee Relations, Performance Management, NLP, Communication, SQL, HR Policies, Onboarding",Masters,HR Manager
+Fiona Garcia,5,"CSS, C++, JavaScript, Creativity, HTML, Adobe Creative Suite, Node.js, SQL, Data Structures",Bachelors,Software Engineer
+Hannah Smith,6,"Git, Data Analytics, Leadership, SQL, React, Market Research, Scrum",Bachelors,Product Manager
+Ethan Williams,14,"Typography, Illustrator, Pandas, NLP, Statistics, SQL, PyTorch, Data Visualization",Bachelors,Data Scientist
+Bob Garcia,6,"Deep Learning, Pandas, CSS, R, HTML, SQL, PyTorch, Machine Learning, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Michael Brown,0,"Marketing, UI/UX, Figma, Creativity, Communication, Adobe Creative Suite, InDesign",Masters,Graphic Designer
+Michael Davis,8,"Conflict Resolution, Employee Relations, Performance Management, C++, Communication, Docker, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Alice Miller,2,"Git, CSS, Product Lifecycle, HTML, Python, Docker, SQL, Node.js, Product Roadmap, Data Structures",Bachelors,Software Engineer
+Hannah Jones,12,"Marketing, Customer Relationship Management, Lead Generation, Communication, Salesforce, HR Policies, Negotiation, Cold Calling",Bachelors,Sales Representative
+Hannah Jones,9,"Figma, R, Creativity, Web Design, Adobe Creative Suite, Machine Learning, Photoshop",Bachelors,Graphic Designer
+Hannah Jones,11,"Data Analytics, Stakeholder Management, User Stories, Adobe Creative Suite, SQL, Product Roadmap, Typography",Masters,Product Manager
+Emily Wilson,12,"Marketing, CRM, Typography, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, InDesign, Negotiation, Cold Calling",Bachelors,Sales Representative
+Hannah Martinez,15,"Data Analytics, UI/UX, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Market Research, Typography",PhD,Product Manager
+Alice Johnson,1,"Deep Learning, Stakeholder Management, Pandas, NLP, Python, Market Research, TensorFlow",Masters,Data Scientist
+Alice Wilson,1,"Figma, Illustrator, CSS, C++, Creativity, Web Design, InDesign, Photoshop",Bachelors,Graphic Designer
+Jane Martinez,9,"Conflict Resolution, Performance Management, Communication, Product Roadmap, Market Research, Onboarding, Recruiting",Masters,HR Manager
+George Jones,9,"Marketing, CRM, Customer Relationship Management, Lead Generation, R, Communication, Sales Pitch, SQL, Salesforce, Cold Calling",Masters,Sales Representative
+Charlie Smith,4,"Marketing, Lead Generation, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Scrum",High School,Product Manager
+Jane Johnson,7,"Employee Relations, Conflict Resolution, Performance Management, Communication, SQL, Talent Acquisition, PyTorch, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Diana Brown,2,"Visual Arts, Illustrator, Creativity, Web Design, Communication, HR Policies, InDesign, Photoshop",Bachelors,Graphic Designer
+Emily Wilson,12,"Deep Learning, Pandas, NLP, Communication, Statistics, Python, SQL, Sales Pitch, TensorFlow, Data Visualization",Bachelors,Data Scientist
+John Martinez,6,"Marketing, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Salesforce, HR Policies, Onboarding, Negotiation, Cold Calling",Bachelors,Sales Representative
+Jane Davis,5,"Git, Deep Learning, Algorithms, CSS, C++, JavaScript, HTML, Python, Docker, SQL",Associate Degree,Software Engineer
+Sarah Brown,13,"Visual Arts, Communication, Sales Pitch, Salesforce, InDesign, Negotiation, Cold Calling",Masters,Sales Representative
+Hannah Wilson,12,"Marketing, CRM, Lead Generation, Communication, Sales Pitch, Recruiting, Salesforce, Onboarding, Negotiation, Cold Calling",Bachelors,Sales Representative
+John Martinez,12,"R, Statistics, Node.js, NumPy, PyTorch, Data Structures, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+Michael Williams,14,"Illustrator, Java, C++, JavaScript, HTML, Python, Docker, Node.js, React, InDesign",Bachelors,Software Engineer
+Michael Johnson,6,"Visual Arts, CSS, Java, JavaScript, Web Design, Docker, React",Masters,Software Engineer
+Fiona Brown,0,"Git, Employee Relations, Conflict Resolution, Performance Management, Recruiting, Node.js, HR Policies, Onboarding, Talent Acquisition",Associate Degree,HR Manager
+George Anderson,14,"Data Analytics, Leadership, SQL, Agile, Data Visualization, Machine Learning, Scrum",Bachelors,Product Manager
+Emily Garcia,0,"Marketing, CRM, Customer Relationship Management, Lead Generation, Algorithms, Communication, Sales Pitch, HTML, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Sarah Miller,11,"Git, Stakeholder Management, User Stories, Product Lifecycle, SQL, Product Roadmap, Scrum",Bachelors,Product Manager
+Sarah Anderson,1,"Marketing, CRM, Typography, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Salesforce, Photoshop, Negotiation, Cold Calling",Bachelors,Sales Representative
+Diana Wilson,2,"Deep Learning, Pandas, Communication, Python, Sales Pitch, TensorFlow, Data Visualization",Associate Degree,Data Scientist
+Charlie Garcia,10,"Deep Learning, Conflict Resolution, Employee Relations, Performance Management, Data Visualization, Communication, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Alice Smith,3,"Data Analytics, Stakeholder Management, Leadership, Product Lifecycle, SQL, Agile, Product Roadmap, Salesforce, Market Research, Cold Calling",Bachelors,Product Manager
+John Rodriguez,12,"Git, HTML, Python, Docker, Node.js, Agile, Data Structures, Scrum",Associate Degree,Software Engineer
+Bob Rodriguez,5,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, NLP, SQL, Agile, Product Roadmap, Market Research, Data Visualization",Bachelors,Product Manager
+Bob Smith,7,"Employee Relations, Pandas, R, NLP, Performance Management, Statistics, Machine Learning, TensorFlow",Masters,Data Scientist
+David Jones,12,"Deep Learning, Stakeholder Management, Pandas, Leadership, User Stories, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Charlie Wilson,6,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Recruiting, Salesforce, HR Policies, Negotiation, Cold Calling",PhD,Sales Representative
+Charlie Davis,10,"Typography, Employee Relations, Performance Management, Creativity, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Emily Miller,8,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, HTML, SQL",Bachelors,Product Manager
+Michael Garcia,3,"Visual Arts, R, Creativity, Web Design, Adobe Creative Suite, PyTorch, InDesign, Photoshop",Masters,Graphic Designer
+Fiona Wilson,15,"Git, Conflict Resolution, Employee Relations, Performance Management, JavaScript, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Masters,HR Manager
+Diana Jones,5,"User Stories, Product Lifecycle, Sales Pitch, Agile, Product Roadmap, Market Research, Negotiation, Scrum",Bachelors,Product Manager
+David Smith,8,"Git, CSS, Java, Product Lifecycle, HTML, SQL, React",Masters,Software Engineer
+John Smith,15,"Pandas, R, NLP, Recruiting, Python, Communication, PyTorch, Data Visualization",Bachelors,Data Scientist
+Fiona Anderson,14,"Marketing, Employee Relations, Conflict Resolution, Performance Management, Sales Pitch, Onboarding, Recruiting",Associate Degree,HR Manager
+Ethan Martinez,9,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Python, Salesforce, Negotiation, Data Visualization",Bachelors,Sales Representative
+George Davis,13,"Git, Conflict Resolution, Employee Relations, CSS, Performance Management, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Bob Anderson,5,"Algorithms, Java, JavaScript, Creativity, Docker, SQL, React, InDesign",Bachelors,Software Engineer
+Alice Brown,6,"Stakeholder Management, Illustrator, Leadership, Creativity, Web Design, Adobe Creative Suite, InDesign, Typography",Bachelors,Graphic Designer
+John Smith,12,"Figma, NLP, Web Design, Python, Statistics, PyTorch, Machine Learning, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Sarah Wilson,2,"Marketing, CRM, Customer Relationship Management, Lead Generation, Algorithms, Communication, Sales Pitch, Salesforce, Data Structures, Cold Calling",Bachelors,Sales Representative
+Michael Rodriguez,4,"Data Analytics, UI/UX, InDesign, Leadership, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+George Anderson,1,"Illustrator, Pandas, Statistics, PyTorch, Machine Learning, Photoshop, Data Visualization",Bachelors,Data Scientist
+Alice Williams,5,"Marketing, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, HR Policies, Cold Calling",Masters,Sales Representative
+Sarah Johnson,5,"NLP, Recruiting, Statistics, SQL, PyTorch, Onboarding, Data Visualization",Bachelors,Data Scientist
+Sarah Williams,15,"Employee Relations, Conflict Resolution, Illustrator, Performance Management, Communication, Talent Acquisition, HR Policies, Photoshop, Onboarding, Recruiting",Masters,HR Manager
+Jane Johnson,6,"Pandas, InDesign, R, NLP, Creativity, Statistics, Machine Learning, TensorFlow",Bachelors,Data Scientist
+Sarah Miller,12,"UI/UX, Deep Learning, Figma, Visual Arts, NLP, Adobe Creative Suite, InDesign, Typography",Bachelors,Graphic Designer
+Hannah Garcia,2,"Stakeholder Management, Leadership, Product Lifecycle, Docker, Agile, Product Roadmap, Data Structures, Market Research",Masters,Product Manager
+George Johnson,1,"Conflict Resolution, Performance Management, Communication, Talent Acquisition, HR Policies, Negotiation, Recruiting",Bachelors,HR Manager
+Fiona Wilson,5,"UI/UX, Figma, Customer Relationship Management, Illustrator, Creativity, Web Design, Adobe Creative Suite, Salesforce, InDesign, Photoshop, Typography",Associate Degree,Graphic Designer
+Michael Smith,11,"Git, UI/UX, Figma, Illustrator, JavaScript, Creativity, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Sarah Jones,14,"Data Analytics, Conflict Resolution, Employee Relations, Performance Management, Recruiting, Communication, Market Research, Talent Acquisition",Masters,HR Manager
+Michael Miller,12,"Employee Relations, Conflict Resolution, Performance Management, Communication, Recruiting, Sales Pitch, Salesforce, HR Policies, Onboarding, Talent Acquisition",Masters,HR Manager
+Diana Williams,12,"CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Python, Salesforce, React",Bachelors,Sales Representative
+Fiona Anderson,15,"Marketing, CRM, Typography, Customer Relationship Management, Visual Arts, Lead Generation, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Jane Davis,2,"Git, Conflict Resolution, CSS, C++, HTML, SQL, Node.js, Recruiting",Bachelors,Software Engineer
+Jane Rodriguez,0,"Figma, Visual Arts, Stakeholder Management, Illustrator, Product Roadmap, InDesign, Typography",PhD,Graphic Designer
+Jane Martinez,2,"Git, Algorithms, Java, Leadership, JavaScript, HTML, Docker, SQL, Node.js, React",Bachelors,Software Engineer
+Michael Wilson,1,"CRM, Lead Generation, Leadership, User Stories, Communication, Negotiation, Cold Calling",Masters,Sales Representative
+Charlie Anderson,5,"Algorithms, Pandas, Java, C++, HTML, Docker, SQL, TensorFlow",Bachelors,Software Engineer
+Diana Johnson,14,"Visual Arts, Conflict Resolution, Employee Relations, Communication, Recruiting, HR Policies, Photoshop, Onboarding, Talent Acquisition",Masters,HR Manager
+Emily Williams,10,"Data Analytics, UI/UX, Figma, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research",Masters,Product Manager
+Alice Jones,8,"UI/UX, Cold Calling, Figma, Visual Arts, Illustrator, Adobe Creative Suite, Sales Pitch, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Ethan Anderson,6,"UI/UX, Figma, Creativity, Web Design, Recruiting, Adobe Creative Suite, Onboarding, Typography",Masters,Graphic Designer
+Ethan Davis,11,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, SQL, Agile, NumPy, Market Research, Scrum",Masters,Product Manager
+Fiona Davis,0,"Visual Arts, Illustrator, R, Creativity, Web Design, Adobe Creative Suite, PyTorch, Photoshop",Bachelors,Graphic Designer
+Alice Anderson,5,"NLP, Python, SQL, NumPy, Talent Acquisition, Onboarding, Data Visualization",Associate Degree,Data Scientist
+Fiona Wilson,14,"Deep Learning, Algorithms, R, NLP, HTML, Python, NumPy, TensorFlow",Bachelors,Data Scientist
+Emily Martinez,10,"Marketing, CRM, Customer Relationship Management, Pandas, Communication, Salesforce, Data Visualization, Negotiation, Cold Calling",Bachelors,Sales Representative
+Sarah Garcia,10,"Data Analytics, Stakeholder Management, Illustrator, User Stories, Web Design, SQL, Market Research, Scrum",Bachelors,Product Manager
+Diana Martinez,7,"UI/UX, Data Analytics, Figma, Creativity, Product Lifecycle, InDesign, Typography",Bachelors,Graphic Designer
+Charlie Wilson,0,"Employee Relations, Conflict Resolution, Illustrator, Performance Management, Communication, HR Policies, InDesign, Onboarding, Talent Acquisition",Masters,HR Manager
+Bob Davis,10,"UI/UX, Figma, Visual Arts, Illustrator, Pandas, Creativity, Web Design, InDesign, Photoshop, TensorFlow, Typography",Bachelors,Graphic Designer
+John Wilson,12,"UI/UX, Figma, Illustrator, Employee Relations, Recruiting, Adobe Creative Suite, InDesign, Typography",High School,Graphic Designer
+David Garcia,1,"UI/UX, Deep Learning, Figma, Illustrator, Web Design, Data Visualization, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Diana Williams,14,"CSS, Java, C++, JavaScript, Leadership, Python, Docker, Node.js, Agile, Data Structures",Bachelors,Software Engineer
+John Williams,12,"Stakeholder Management, CSS, Leadership, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Scrum",Masters,Product Manager
+George Jones,5,"Data Analytics, Stakeholder Management, User Stories, Product Lifecycle, Python, SQL, Agile, Product Roadmap, Node.js, Market Research, Scrum",Masters,Product Manager
+Jane Martinez,6,"R, NLP, User Stories, SQL, NumPy, Product Roadmap, PyTorch",Bachelors,Data Scientist
+Jane Anderson,9,"Stakeholder Management, Algorithms, Product Lifecycle, HTML, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Charlie Garcia,7,"Employee Relations, Pandas, Performance Management, Communication, Recruiting, SQL, HR Policies, Onboarding, Talent Acquisition",Masters,HR Manager
+Charlie Jones,0,"Conflict Resolution, Pandas, Performance Management, Communication, Statistics, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Ethan Garcia,2,"CRM, Customer Relationship Management, R, Communication, Sales Pitch, Statistics, Salesforce",Masters,Sales Representative
+Diana Garcia,11,"Git, Employee Relations, CSS, C++, JavaScript, HTML, Python, Node.js, SQL, Onboarding",PhD,Software Engineer
+John Rodriguez,3,"UI/UX, Figma, Visual Arts, Creativity, Web Design, Recruiting, Adobe Creative Suite, HR Policies, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+David Smith,8,"UI/UX, Figma, Visual Arts, Illustrator, Web Design, Adobe Creative Suite, Salesforce, InDesign, Photoshop, Negotiation, Typography",Masters,Graphic Designer
+Ethan Brown,8,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Creativity, SQL, Agile, Product Roadmap, InDesign, Scrum",Masters,Product Manager
+George Garcia,9,"Git, UI/UX, Algorithms, CSS, Java, C++, Web Design, Data Structures, SQL, React",Bachelors,Software Engineer
+Hannah Martinez,8,"Typography, Employee Relations, Conflict Resolution, Illustrator, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Hannah Smith,5,"Marketing, Git, CRM, Customer Relationship Management, Lead Generation, Sales Pitch, Salesforce, React, Negotiation, Cold Calling",Bachelors,Sales Representative
+George Wilson,14,"Marketing, CRM, Customer Relationship Management, Visual Arts, Lead Generation, Communication, Sales Pitch, InDesign, Negotiation, Cold Calling",Masters,Sales Representative
+Fiona Johnson,1,"Marketing, CRM, Customer Relationship Management, User Stories, Product Lifecycle, Communication, Negotiation, Cold Calling",Bachelors,Sales Representative
+Sarah Brown,13,"Marketing, CRM, Customer Relationship Management, Sales Pitch, Node.js, Data Structures, Negotiation, Cold Calling",Bachelors,Sales Representative
+David Wilson,2,"Git, Figma, Illustrator, Web Design, Adobe Creative Suite, SQL, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Emily Garcia,4,"Data Analytics, Lead Generation, Leadership, User Stories, Product Lifecycle, Sales Pitch, SQL, Agile, Product Roadmap, Market Research",Bachelors,Product Manager
+Fiona Smith,9,"UI/UX, Figma, Visual Arts, Illustrator, Java, Creativity, Data Structures, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Ethan Wilson,11,"Deep Learning, Communication, Python, Statistics, SQL, PyTorch, HR Policies, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+Diana Jones,0,"Git, Visual Arts, CSS, JavaScript, Docker, Node.js, React, InDesign",Bachelors,Software Engineer
+John Davis,9,"Figma, Pandas, Python, SQL, NumPy, Photoshop, TensorFlow",Bachelors,Data Scientist
+Michael Martinez,11,"UI/UX, Visual Arts, Web Design, Docker, Data Structures, InDesign, Typography",High School,Graphic Designer
+George Williams,3,"Algorithms, CSS, JavaScript, User Stories, Product Lifecycle, HTML, Node.js",Associate Degree,Software Engineer
+Diana Martinez,4,"Algorithms, C++, JavaScript, HTML, Python, Adobe Creative Suite, Node.js, SQL, React, InDesign",Bachelors,Software Engineer
+Ethan Smith,3,"Employee Relations, Conflict Resolution, Performance Management, Data Visualization, Communication, Recruiting, HR Policies, TensorFlow, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Michael Rodriguez,8,"Marketing, Customer Relationship Management, Employee Relations, Conflict Resolution, Performance Management, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Hannah Martinez,3,"R, Communication, Statistics, Python, PyTorch, Machine Learning, Onboarding, Data Visualization",Bachelors,Data Scientist
+Alice Garcia,8,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Communication, Sales Pitch, SQL, Agile, Market Research",Bachelors,Product Manager
+Charlie Martinez,10,"Marketing, CRM, Lead Generation, Employee Relations, Communication, Salesforce, Onboarding, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Diana Wilson,15,"Marketing, CRM, Customer Relationship Management, Visual Arts, Lead Generation, Illustrator, Sales Pitch, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+John Smith,3,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Web Design, Scrum, Market Research, Photoshop, Typography",Bachelors,Graphic Designer
+Emily Johnson,0,"Data Analytics, Stakeholder Management, Employee Relations, Leadership, User Stories, Product Lifecycle, SQL, Product Roadmap, HR Policies, Market Research, Scrum",High School,Product Manager
+Ethan Jones,8,"Git, CRM, Communication, Sales Pitch, Docker, Salesforce, Cold Calling",PhD,Sales Representative
+John Davis,1,"Illustrator, Creativity, Web Design, Recruiting, InDesign, Photoshop, Talent Acquisition",Associate Degree,Graphic Designer
+David Jones,1,"Git, CSS, Java, C++, JavaScript, Leadership, User Stories, Node.js, Data Structures",Masters,Software Engineer
+George Wilson,3,"Git, Stakeholder Management, CSS, Java, HTML, Python, Node.js, SQL, React, Data Structures",Bachelors,Software Engineer
+George Williams,1,"CRM, Customer Relationship Management, Lead Generation, Illustrator, Creativity, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Hannah Wilson,13,"CRM, Customer Relationship Management, Lead Generation, Salesforce, Onboarding, Negotiation, Talent Acquisition",Masters,Sales Representative
+John Smith,15,"Git, Visual Arts, CSS, JavaScript, HTML, Python, Docker, InDesign",Associate Degree,Software Engineer
+Charlie Johnson,14,"Employee Relations, Pandas, Performance Management, Python, NumPy, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Ethan Williams,11,"Data Analytics, CRM, Leadership, Sales Pitch, Agile, Product Roadmap, Scrum",Masters,Product Manager
+Sarah Johnson,5,"Data Analytics, R, Statistics, Python, SQL, NumPy, PyTorch, Market Research, TensorFlow",Bachelors,Data Scientist
+Diana Jones,14,"Conflict Resolution, Algorithms, Communication, Data Structures, Talent Acquisition, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+David Jones,2,"Git, Visual Arts, Algorithms, JavaScript, Docker, SQL, Node.js, React, Data Structures, InDesign",Masters,Software Engineer
+John Brown,3,"Conflict Resolution, Employee Relations, Performance Management, Leadership, Communication, Talent Acquisition, Product Roadmap, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Diana Johnson,2,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Statistics, Salesforce, Machine Learning, Negotiation, Cold Calling",Bachelors,Sales Representative
+Fiona Miller,6,"Conflict Resolution, Communication, Recruiting, SQL, Product Roadmap, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+John Davis,7,"Data Analytics, Leadership, Creativity, SQL, Agile, InDesign, Scrum",Bachelors,Product Manager
+Hannah Smith,6,"CRM, Customer Relationship Management, Communication, Python, Salesforce, TensorFlow, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Diana Jones,5,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Docker, Salesforce, React, Negotiation, Cold Calling",PhD,Sales Representative
+David Anderson,8,"Employee Relations, Pandas, Performance Management, Communication, Recruiting, Data Visualization, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Emily Brown,8,"Git, Deep Learning, Algorithms, CSS, Java, C++, JavaScript, HTML, Docker, React, TensorFlow",Bachelors,Software Engineer
+Fiona Garcia,13,"UI/UX, Data Analytics, Visual Arts, Leadership, Web Design, Adobe Creative Suite, Typography",Bachelors,Graphic Designer
+Bob Brown,14,"Git, Employee Relations, Java, JavaScript, Data Structures, HTML, Docker, Node.js, React, Recruiting",Bachelors,Software Engineer
+Diana Davis,0,"Data Analytics, Stakeholder Management, Creativity, Agile, Product Roadmap, Market Research, Typography",Associate Degree,Product Manager
+Bob Williams,7,"Data Analytics, Pandas, NLP, Leadership, Statistics, SQL, NumPy, PyTorch, TensorFlow, Data Visualization",Masters,Data Scientist
+John Anderson,0,"Git, C++, JavaScript, Python, Docker, SQL, NumPy, React, TensorFlow",Bachelors,Software Engineer
+Hannah Garcia,0,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Creativity, Adobe Creative Suite, SQL, Agile, Product Roadmap, Scrum",Bachelors,Product Manager
+David Anderson,4,"Figma, Visual Arts, Illustrator, Creativity, Web Design, Talent Acquisition, HR Policies, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Charlie Martinez,6,"Git, Employee Relations, Algorithms, CSS, Java, Docker, Node.js, HR Policies, React",Bachelors,Software Engineer
+David Anderson,13,"UI/UX, Figma, Visual Arts, Illustrator, Conflict Resolution, Performance Management, Creativity, Photoshop",Masters,Graphic Designer
+Alice Davis,1,"Git, Algorithms, Java, JavaScript, HTML, Docker, SQL, Node.js, PyTorch, Data Structures, Data Visualization",Masters,Software Engineer
+Jane Jones,14,"UI/UX, Figma, Visual Arts, Illustrator, Leadership, Creativity, Web Design, Adobe Creative Suite, Scrum, InDesign, Typography",Masters,Graphic Designer
+Hannah Rodriguez,9,"Figma, C++, Docker, Node.js, SQL, Data Structures, Photoshop",Bachelors,Software Engineer
+George Miller,14,"Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, SQL, HR Policies, Market Research, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Alice Davis,3,"Employee Relations, Conflict Resolution, Performance Management, Docker, Node.js, Onboarding, Recruiting",PhD,HR Manager
+Emily Martinez,14,"Marketing, Lead Generation, Conflict Resolution, Performance Management, Communication, Recruiting, Onboarding, Talent Acquisition",Masters,HR Manager
+Michael Garcia,0,"Lead Generation, Algorithms, HTML, Python, Docker, SQL, Data Structures, Node.js, React, Negotiation",Bachelors,Software Engineer
+Ethan Garcia,8,"Deep Learning, Employee Relations, Pandas, R, Communication, Statistics, SQL, NumPy, PyTorch, Machine Learning, TensorFlow",Masters,Data Scientist
+Michael Garcia,15,"Conflict Resolution, Performance Management, Java, Communication, Data Structures, HR Policies, Onboarding, Recruiting",High School,HR Manager
+Jane Davis,6,"UI/UX, Deep Learning, Figma, Visual Arts, Illustrator, Creativity, Adobe Creative Suite, Statistics, Photoshop, Typography",Associate Degree,Graphic Designer
+John Smith,12,"Git, Conflict Resolution, Employee Relations, Performance Management, Communication, Node.js, HR Policies, Onboarding",PhD,HR Manager
+Michael Garcia,9,"Marketing, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Agile, Salesforce, Market Research, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Ethan Johnson,2,"Stakeholder Management, Conflict Resolution, Employee Relations, Performance Management, Agile, Talent Acquisition, Onboarding, Recruiting",Bachelors,HR Manager
+Charlie Martinez,12,"Employee Relations, Conflict Resolution, CSS, Performance Management, Communication, React, HR Policies, Onboarding, Talent Acquisition",High School,HR Manager
+Emily Williams,12,"Stakeholder Management, Leadership, User Stories, Product Lifecycle, JavaScript, SQL, Agile, Product Roadmap, Node.js, Scrum",Bachelors,Product Manager
+Sarah Garcia,2,"Git, Customer Relationship Management, Algorithms, C++, JavaScript, HTML, Python, Docker, SQL, Sales Pitch, Data Structures",Masters,Software Engineer
+Hannah Miller,11,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Adobe Creative Suite, Salesforce, InDesign, Negotiation, Cold Calling",Masters,Sales Representative
+Alice Davis,15,"Git, Algorithms, C++, HTML, Python, Docker, SQL, Node.js, NumPy, React, Machine Learning",Associate Degree,Software Engineer
+Hannah Williams,11,"Marketing, Pandas, NLP, Statistics, Python, NumPy, Machine Learning, Negotiation, Data Visualization",High School,Data Scientist
+George Davis,10,"Conflict Resolution, Employee Relations, Performance Management, C++, Communication, Recruiting, Python, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Emily Rodriguez,2,"Git, CSS, C++, JavaScript, Leadership, HTML, Docker, Data Structures, Market Research",Bachelors,Software Engineer
+Michael Williams,13,"CRM, Communication, Sales Pitch, Salesforce, Onboarding, Cold Calling",Bachelors,Sales Representative
+Ethan Garcia,4,"Data Analytics, Employee Relations, Conflict Resolution, User Stories, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+John Johnson,8,"Conflict Resolution, Algorithms, CSS, Java, C++, HTML, Python, SQL, Talent Acquisition",Bachelors,Software Engineer
+David Johnson,2,"Data Analytics, Stakeholder Management, Conflict Resolution, Leadership, User Stories, Product Lifecycle, Communication, SQL, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Ethan Davis,7,"Visual Arts, Illustrator, CSS, Java, Adobe Creative Suite, Photoshop, Typography",Bachelors,Graphic Designer
+Jane Martinez,3,"Marketing, CRM, Customer Relationship Management, Lead Generation, Java, Sales Pitch, Node.js, Negotiation, Cold Calling",Masters,Sales Representative
+Michael Anderson,0,"Illustrator, Algorithms, Web Design, SQL, InDesign, Photoshop, Typography",Associate Degree,Graphic Designer
+Bob Garcia,9,"Stakeholder Management, Leadership, User Stories, Recruiting, SQL, Product Roadmap, Market Research, Talent Acquisition",Masters,Product Manager
+Charlie Rodriguez,0,"Marketing, Customer Relationship Management, Lead Generation, Leadership, Communication, Sales Pitch, Product Roadmap, Salesforce, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Jane Williams,1,"Stakeholder Management, Pandas, R, NLP, Python, Statistics, NumPy, Agile, PyTorch, Machine Learning, Data Visualization",Bachelors,Data Scientist
+George Brown,14,"Deep Learning, Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, SQL, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Charlie Brown,2,"Git, Algorithms, Java, HTML, Python, Docker, SQL, Node.js, Communication, Data Structures, Talent Acquisition",Bachelors,Software Engineer
+Jane Wilson,0,"UI/UX, Figma, Stakeholder Management, Illustrator, Creativity, Web Design, Adobe Creative Suite, Product Roadmap, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Sarah Martinez,3,"Employee Relations, Conflict Resolution, Performance Management, Communication, Recruiting, Node.js, React, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+George Davis,14,"UI/UX, Figma, Illustrator, Creativity, Web Design, Adobe Creative Suite, Machine Learning, InDesign, Photoshop, TensorFlow, Typography",Associate Degree,Graphic Designer
+Emily Smith,3,"Conflict Resolution, Performance Management, Communication, NumPy, PyTorch, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Jane Davis,5,"CRM, Customer Relationship Management, Lead Generation, Algorithms, Sales Pitch, SQL, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Bob Miller,4,"Git, Data Analytics, Algorithms, JavaScript, HTML, Python, Docker, Node.js, SQL, Data Structures",Bachelors,Software Engineer
+Alice Johnson,14,"Visual Arts, Illustrator, Creativity, Adobe Creative Suite, NumPy, PyTorch, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Ethan Miller,0,"UI/UX, Figma, Illustrator, Conflict Resolution, Creativity, Web Design, HR Policies, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+George Davis,10,"Employee Relations, Conflict Resolution, Performance Management, Communication, Sales Pitch, HR Policies, Onboarding, Negotiation, Recruiting",Bachelors,HR Manager
+Diana Garcia,13,"Algorithms, CSS, Java, JavaScript, Communication, SQL, React, Data Structures, Onboarding",Bachelors,Software Engineer
+Charlie Anderson,3,"UI/UX, Figma, Illustrator, Creativity, Web Design, Adobe Creative Suite, SQL, Market Research, InDesign, Photoshop, Typography",High School,Graphic Designer
+David Miller,10,"Marketing, CRM, Deep Learning, Lead Generation, Salesforce, Machine Learning, Cold Calling",Masters,Sales Representative
+Charlie Williams,13,"Marketing, CRM, Customer Relationship Management, Visual Arts, Lead Generation, Creativity, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Emily Williams,10,"Figma, Visual Arts, Illustrator, Creativity, Web Design, Adobe Creative Suite, SQL, InDesign, Photoshop, TensorFlow, Typography",Masters,Graphic Designer
+George Davis,1,"Data Analytics, Pandas, R, NLP, Statistics, Python, SQL, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Michael Garcia,11,"Employee Relations, Conflict Resolution, Performance Management, User Stories, Talent Acquisition, Scrum, HR Policies, Recruiting",PhD,HR Manager
+Michael Wilson,10,"Stakeholder Management, Illustrator, User Stories, Adobe Creative Suite, SQL, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Charlie Jones,13,"Deep Learning, Pandas, R, NLP, Java, Python, NumPy, Machine Learning, TensorFlow",Bachelors,Data Scientist
+Diana Anderson,4,"UI/UX, Employee Relations, Creativity, Web Design, Recruiting, Adobe Creative Suite, Photoshop, Typography",Associate Degree,Graphic Designer
+John Davis,5,"Stakeholder Management, Pandas, R, NLP, Statistics, Python, SQL, PyTorch, TensorFlow, Scrum",High School,Data Scientist
+Emily Miller,11,"Stakeholder Management, Leadership, User Stories, Product Lifecycle, SQL, Agile, Machine Learning, TensorFlow, Scrum",PhD,Product Manager
+Ethan Wilson,4,"CRM, Typography, Customer Relationship Management, Lead Generation, Illustrator, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Hannah Miller,13,"Data Analytics, Stakeholder Management, Java, Leadership, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, Node.js, Scrum",Masters,Product Manager
+Sarah Martinez,3,"Lead Generation, Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, Negotiation, Talent Acquisition",Bachelors,HR Manager
+Michael Davis,0,"UI/UX, Figma, Visual Arts, Illustrator, JavaScript, Creativity, Adobe Creative Suite, Docker, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Sarah Wilson,7,"Figma, Visual Arts, Illustrator, Web Design, Photoshop, Onboarding, Talent Acquisition",Masters,Graphic Designer
+Michael Martinez,0,"Communication, Sales Pitch, SQL, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Fiona Smith,4,"Git, Algorithms, CSS, Performance Management, C++, Docker, SQL, HR Policies, React, Data Structures",Bachelors,Software Engineer
+Ethan Wilson,4,"UI/UX, Figma, User Stories, Web Design, Adobe Creative Suite, Product Roadmap, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Fiona Davis,13,"R, NLP, SQL, PyTorch, TensorFlow, Scrum",Associate Degree,Data Scientist
+David Martinez,8,"Marketing, CRM, Customer Relationship Management, CSS, Java, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Associate Degree,Sales Representative
+George Brown,1,"Cold Calling, Customer Relationship Management, Visual Arts, Illustrator, Creativity, Adobe Creative Suite, Photoshop, Typography",Masters,Graphic Designer
+Michael Martinez,3,"Marketing, CRM, Customer Relationship Management, Lead Generation, Python, Docker, Salesforce, Cold Calling",Masters,Sales Representative
+George Wilson,10,"Figma, Visual Arts, Illustrator, Creativity, Product Lifecycle, Adobe Creative Suite, Scrum, InDesign, Typography",Bachelors,Graphic Designer
+Emily Johnson,2,"Marketing, Customer Relationship Management, Visual Arts, Illustrator, Sales Pitch, Salesforce, Negotiation",Masters,Sales Representative
+Charlie Brown,7,"UI/UX, Figma, Illustrator, Web Design, Product Roadmap, Market Research, Photoshop",Bachelors,Graphic Designer
+Ethan Wilson,3,"Marketing, Figma, Visual Arts, Creativity, Salesforce, InDesign, Typography",Masters,Graphic Designer
+Jane Williams,14,"Deep Learning, Pandas, NLP, Communication, Python, Statistics, NumPy, PyTorch, Machine Learning, TensorFlow, Cold Calling",Bachelors,Data Scientist
+David Anderson,0,"Git, Pandas, R, Statistics, Docker, NumPy, Machine Learning, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Alice Garcia,4,"Deep Learning, R, NLP, C++, Python, Data Structures, TensorFlow",Masters,Data Scientist
+Fiona Brown,7,"Git, UI/UX, CSS, Java, C++, Python, Docker, Node.js, React, Typography",PhD,Software Engineer
+Emily Martinez,5,"Git, Algorithms, CSS, C++, JavaScript, Python, NumPy, React, Data Structures, TensorFlow",Masters,Software Engineer
+Ethan Martinez,0,"Customer Relationship Management, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Sales Pitch, Agile, Product Roadmap",Associate Degree,Product Manager
+Hannah Jones,4,"Stakeholder Management, Leadership, User Stories, Product Lifecycle, Python, Agile, Product Roadmap, Data Visualization, Market Research, Scrum",Bachelors,Product Manager
+Emily Davis,8,"CSS, C++, HTML, Python, Docker, SQL, InDesign, Photoshop",Bachelors,Software Engineer
+Fiona Smith,12,"Cold Calling, Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Masters,HR Manager
+Charlie Wilson,13,"UI/UX, Figma, Illustrator, Creativity, Adobe Creative Suite, Python, React, InDesign, Photoshop",Bachelors,Graphic Designer
+Michael Davis,7,"UI/UX, Illustrator, Web Design, HTML, Adobe Creative Suite, Data Structures, InDesign",Masters,Graphic Designer
+Bob Garcia,11,"Data Analytics, Pandas, Python, Statistics, NumPy, Scrum, Machine Learning, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Sarah Garcia,15,"CRM, Lead Generation, Sales Pitch, Docker, Python, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Ethan Miller,10,"Marketing, CRM, Customer Relationship Management, Java, Sales Pitch, Node.js, Cold Calling",Masters,Sales Representative
+Bob Smith,12,"Git, CSS, C++, HTML, Python, SQL, Node.js, PyTorch, Data Structures, Data Visualization",Bachelors,Software Engineer
+John Jones,8,"UI/UX, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Web Design, SQL, Agile, Product Roadmap, Market Research, Scrum",Masters,Product Manager
+Jane Jones,2,"Git, Java, C++, Creativity, HTML, Docker, Node.js, Data Structures, Photoshop",Associate Degree,Software Engineer
+Charlie Davis,3,"Git, Algorithms, CSS, Java, Docker, Node.js, SQL, Data Structures, Scrum",Bachelors,Software Engineer
+Fiona Miller,8,"CRM, Java, JavaScript, HTML, Node.js, React, Cold Calling",Masters,Software Engineer
+Jane Anderson,4,"Stakeholder Management, Pandas, Leadership, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Scrum",High School,Product Manager
+Ethan Miller,15,"Algorithms, C++, Data Structures, Python, Docker, SQL, React, Data Visualization",Masters,Software Engineer
+Alice Smith,15,"Deep Learning, Employee Relations, Pandas, R, Performance Management, Statistics, Python, SQL, PyTorch, Machine Learning, TensorFlow",Masters,Data Scientist
+Bob Johnson,15,"Employee Relations, Pandas, R, NLP, Statistics, Python, SQL, PyTorch, Machine Learning, Onboarding, Data Visualization",Associate Degree,Data Scientist
+Ethan Anderson,2,"Git, Stakeholder Management, Leadership, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, Node.js, Market Research",Masters,Product Manager
+David Johnson,1,"Git, Deep Learning, Pandas, R, Statistics, Docker, SQL, NumPy, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+Michael Wilson,12,"Marketing, Customer Relationship Management, Lead Generation, C++, Sales Pitch, Salesforce, Data Structures, Cold Calling",Bachelors,Sales Representative
+David Smith,7,"Figma, Visual Arts, CSS, Creativity, Web Design, SQL, InDesign",Bachelors,Graphic Designer
+Bob Brown,12,"Figma, Visual Arts, Illustrator, Creativity, Web Design, HTML, Adobe Creative Suite, Data Structures, Photoshop, Typography",High School,Graphic Designer
+Diana Jones,2,"CRM, Customer Relationship Management, Lead Generation, Sales Pitch, Docker, Data Structures, Negotiation, Cold Calling",Bachelors,Sales Representative
+Emily Martinez,10,"Deep Learning, R, NLP, Communication, NumPy, Machine Learning, Negotiation",Associate Degree,Data Scientist
+Emily Jones,4,"CSS, HTML, Python, Communication, SQL, Data Structures, Cold Calling",Bachelors,Software Engineer
+John Williams,9,"UI/UX, Illustrator, R, Python, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Sarah Rodriguez,5,"Conflict Resolution, Employee Relations, Performance Management, Product Lifecycle, Communication, Talent Acquisition, Scrum, HR Policies, Onboarding, Recruiting",PhD,HR Manager
+Hannah Johnson,7,"Java, Python, Statistics, SQL, NumPy, Docker, TensorFlow",Masters,Data Scientist
+Jane Jones,1,"Marketing, Figma, Illustrator, Communication, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Alice Wilson,8,"Deep Learning, Pandas, R, Statistics, SQL, NumPy, PyTorch, React, Machine Learning",Bachelors,Data Scientist
+Emily Miller,8,"CRM, Employee Relations, Conflict Resolution, Performance Management, Communication, Recruiting, Sales Pitch, Onboarding, Talent Acquisition",PhD,HR Manager
+Michael Anderson,9,"Pandas, R, NLP, Communication, NumPy, Machine Learning, Recruiting",Bachelors,Data Scientist
+Ethan Rodriguez,4,"Deep Learning, Pandas, Algorithms, NLP, Statistics, Python, NumPy, PyTorch, TensorFlow",Masters,Data Scientist
+John Jones,5,"CRM, Employee Relations, Performance Management, Talent Acquisition, Salesforce, HR Policies, Recruiting",Bachelors,HR Manager
+Emily Martinez,13,"Marketing, CRM, Customer Relationship Management, Lead Generation, Pandas, Communication, Sales Pitch, Salesforce, Machine Learning, Negotiation, Cold Calling",Bachelors,Sales Representative
+Michael Anderson,6,"UI/UX, Visual Arts, Illustrator, Creativity, Web Design, React, Data Structures, InDesign, Photoshop, Typography",High School,Graphic Designer
+Charlie Brown,1,"Git, Employee Relations, Algorithms, Conflict Resolution, C++, Python, React, Data Structures",Masters,Software Engineer
+George Johnson,6,"Algorithms, CSS, Java, C++, Product Lifecycle, HTML, Docker, Node.js, Agile, React",Associate Degree,Software Engineer
+Diana Johnson,4,"Git, UI/UX, Creativity, Web Design, Adobe Creative Suite, Python, Photoshop, Typography",Masters,Graphic Designer
+John Smith,15,"Git, Conflict Resolution, Employee Relations, Performance Management, Communication, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Ethan Wilson,8,"UI/UX, Visual Arts, Performance Management, Creativity, Web Design, Adobe Creative Suite, InDesign, Onboarding, Typography",Associate Degree,Graphic Designer
+Ethan Miller,14,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, SQL, Agile, Market Research, Onboarding, Recruiting",Bachelors,Product Manager
+Emily Jones,3,"Deep Learning, R, Leadership, NumPy, PyTorch, Machine Learning, TensorFlow, Scrum",Bachelors,Data Scientist
+Diana Williams,9,"Data Analytics, Leadership, User Stories, Product Lifecycle, C++, HTML, SQL, Market Research, Scrum",High School,Product Manager
+Emily Rodriguez,7,"Algorithms, JavaScript, Python, Docker, SQL, HR Policies, React, Data Structures, Onboarding",Bachelors,Software Engineer
+John Johnson,6,"Marketing, CRM, Typography, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Adobe Creative Suite, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Jane Johnson,2,"Algorithms, Java, C++, JavaScript, HTML, Python, Docker, Agile, React, Data Structures, Market Research",PhD,Software Engineer
+Fiona Williams,1,"Deep Learning, Conflict Resolution, Employee Relations, Performance Management, Communication, Talent Acquisition, PyTorch, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+George Wilson,1,"Git, Conflict Resolution, CSS, Java, C++, JavaScript, Python, Docker, SQL, Node.js, Recruiting",Bachelors,Software Engineer
+Fiona Johnson,5,"Marketing, CRM, Figma, Customer Relationship Management, Lead Generation, Illustrator, Communication, Salesforce, Negotiation",Bachelors,Sales Representative
+Jane Jones,13,"Marketing, CRM, Figma, Creativity, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Diana Rodriguez,12,"UI/UX, Deep Learning, R, Python, NumPy, PyTorch, InDesign, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Bob Anderson,5,"Git, Algorithms, Python, SQL, Node.js, React, Market Research, Scrum",Bachelors,Software Engineer
+Hannah Miller,4,"Employee Relations, Conflict Resolution, Communication, Recruiting, HR Policies, Onboarding, Negotiation, Talent Acquisition",Bachelors,HR Manager
+George Jones,0,"Data Analytics, CRM, Cold Calling, Stakeholder Management, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Jane Garcia,2,"Git, Conflict Resolution, CSS, JavaScript, HTML, Python, Docker, Node.js, HR Policies",Masters,Software Engineer
+Michael Johnson,8,"Marketing, Data Analytics, Stakeholder Management, Leadership, User Stories, SQL, Agile, Product Roadmap, Salesforce, Scrum",Bachelors,Product Manager
+Alice Davis,3,"UI/UX, Lead Generation, Illustrator, Creativity, Web Design, Sales Pitch, InDesign",Bachelors,Graphic Designer
+Alice Brown,4,"UI/UX, Deep Learning, Typography, Pandas, NLP, Python, Statistics, SQL, PyTorch, TensorFlow, Data Visualization",Masters,Data Scientist
+Diana Williams,15,"Conflict Resolution, Performance Management, Creativity, Communication, Recruiting, InDesign, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Diana Jones,14,"Pandas, R, NLP, Onboarding, SQL, NumPy, PyTorch, Machine Learning, TensorFlow, Recruiting",Bachelors,Data Scientist
+David Smith,8,"UI/UX, Data Analytics, Visual Arts, Creativity, Product Lifecycle, Adobe Creative Suite, InDesign",Bachelors,Graphic Designer
+Emily Rodriguez,12,"Stakeholder Management, Python, SQL, NumPy, PyTorch, Machine Learning, Data Visualization",Masters,Data Scientist
+John Miller,15,"UI/UX, Visual Arts, Illustrator, Performance Management, Creativity, Web Design, Adobe Creative Suite, InDesign, Photoshop, Onboarding, Typography",Bachelors,Graphic Designer
+Bob Anderson,0,"Performance Management, Talent Acquisition, PyTorch, HR Policies, Machine Learning, Onboarding, Recruiting",PhD,HR Manager
+Hannah Williams,8,"Algorithms, CSS, C++, JavaScript, Python, InDesign, Photoshop",Masters,Software Engineer
+Michael Jones,1,"Deep Learning, Lead Generation, R, NLP, Python, Sales Pitch, SQL, NumPy, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Sarah Davis,2,"Deep Learning, CRM, Pandas, NLP, SQL, NumPy, Salesforce, Machine Learning, TensorFlow",Bachelors,Data Scientist
+Alice Anderson,8,"Java, C++, JavaScript, HTML, Adobe Creative Suite, Node.js, SQL, React, Photoshop",Associate Degree,Software Engineer
+Fiona Davis,9,"CRM, Lead Generation, Communication, Sales Pitch, HR Policies, Onboarding, Negotiation",Bachelors,Sales Representative
+Diana Smith,13,"Customer Relationship Management, Communication, Sales Pitch, HTML, Node.js, Salesforce, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Jane Wilson,3,"CRM, Typography, Customer Relationship Management, Lead Generation, Illustrator, Communication, Cold Calling",Masters,Sales Representative
+Michael Jones,14,"Figma, Visual Arts, Illustrator, Conflict Resolution, Creativity, Adobe Creative Suite, Onboarding, Typography",PhD,Graphic Designer
+Ethan Brown,0,"Deep Learning, Conflict Resolution, Pandas, R, NLP, Python, NumPy, Talent Acquisition, Machine Learning, Data Visualization",Masters,Data Scientist
+Bob Davis,5,"CRM, Customer Relationship Management, Lead Generation, CSS, Communication, Sales Pitch, Node.js, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Michael Garcia,7,"Git, Algorithms, JavaScript, HTML, Statistics, Node.js, SQL, React, Data Visualization",Bachelors,Software Engineer
+Emily Johnson,3,"Deep Learning, Web Design, Statistics, SQL, NumPy, InDesign, TensorFlow",Masters,Data Scientist
+Ethan Johnson,2,"Employee Relations, Conflict Resolution, Illustrator, Performance Management, Creativity, Onboarding, Recruiting",Masters,HR Manager
+Diana Garcia,9,"Marketing, CRM, Customer Relationship Management, Lead Generation, JavaScript, Communication, Python, Negotiation, Cold Calling",Bachelors,Sales Representative
+Ethan Williams,4,"Deep Learning, Pandas, CSS, R, SQL, NumPy, Node.js, Machine Learning, Data Visualization",Masters,Data Scientist
+Michael Jones,6,"Deep Learning, R, Leadership, Statistics, Python, NumPy, PyTorch, TensorFlow, Scrum",Masters,Data Scientist
+David Williams,7,"Data Analytics, CRM, Customer Relationship Management, Sales Pitch, SQL, Salesforce, Cold Calling",Associate Degree,Sales Representative
+Jane Johnson,10,"Data Analytics, CRM, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Communication, SQL, Product Roadmap, Market Research",High School,Product Manager
+David Miller,0,"Employee Relations, Web Design, Adobe Creative Suite, Talent Acquisition, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Bob Smith,11,"Marketing, Customer Relationship Management, Lead Generation, Conflict Resolution, Performance Management, Communication, Sales Pitch, Salesforce, Negotiation",Bachelors,Sales Representative
+Diana Johnson,12,"Deep Learning, Pandas, R, NLP, User Stories, SQL, NumPy, Product Roadmap, PyTorch, Machine Learning, Data Visualization",Masters,Data Scientist
+John Jones,0,"UI/UX, Visual Arts, Illustrator, Web Design, Adobe Creative Suite, Python, Data Visualization, InDesign, Typography",High School,Graphic Designer
+Charlie Johnson,8,"Conflict Resolution, Employee Relations, Performance Management, User Stories, Talent Acquisition, Scrum, Onboarding, Recruiting",Bachelors,HR Manager
+John Johnson,8,"Marketing, Data Analytics, Leadership, Product Lifecycle, Sales Pitch, SQL, Agile, Product Roadmap, Market Research, Scrum",Masters,Product Manager
+Alice Garcia,7,"Git, Data Analytics, Leadership, Product Lifecycle, Python, SQL, Product Roadmap, Scrum",Bachelors,Product Manager
+Diana Rodriguez,2,"Pandas, Java, C++, Python, Docker, React",Masters,Software Engineer
+Fiona Garcia,2,"Figma, Employee Relations, Conflict Resolution, Performance Management, Communication, Recruiting, HR Policies, InDesign, Onboarding, Talent Acquisition",Masters,HR Manager
+Diana Williams,14,"Git, Algorithms, CSS, JavaScript, HTML, Statistics, Docker, SQL, React, Data Structures",Masters,Software Engineer
+David Davis,13,"Data Analytics, Stakeholder Management, Leadership, User Stories, SQL, Agile, NumPy, PyTorch, Scrum",Masters,Product Manager
+Michael Miller,13,"Deep Learning, Pandas, Algorithms, R, NLP, Python, NumPy, Data Structures, Data Visualization",Bachelors,Data Scientist
+John Miller,5,"Git, CSS, Java, C++, JavaScript, Python, Docker, Node.js, HR Policies, React, Talent Acquisition",Bachelors,Software Engineer
+Michael Wilson,9,"Marketing, CRM, Lead Generation, Performance Management, Communication, Sales Pitch, Salesforce, Negotiation",PhD,Sales Representative
+Emily Rodriguez,8,"Employee Relations, R, NLP, Communication, Statistics, NumPy, PyTorch, TensorFlow",Masters,Data Scientist
+David Miller,7,"Git, Figma, Illustrator, C++, Web Design, InDesign, Typography",Masters,Graphic Designer
+Michael Miller,14,"Marketing, Customer Relationship Management, Lead Generation, Recruiting, Sales Pitch, Salesforce, Onboarding, Negotiation, Cold Calling",Bachelors,Sales Representative
+Diana Williams,4,"Marketing, UI/UX, CRM, Typography, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Michael Miller,8,"UI/UX, Figma, Visual Arts, Illustrator, Web Design, Adobe Creative Suite, NumPy, Photoshop, TensorFlow, Typography",Masters,Graphic Designer
+Charlie Miller,9,"NLP, Python, Statistics, SQL, NumPy, PyTorch, InDesign, Typography",Bachelors,Data Scientist
+Jane Rodriguez,7,"Employee Relations, Conflict Resolution, Performance Management, Communication, Python, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Jane Rodriguez,11,"Data Analytics, Conflict Resolution, Employee Relations, Leadership, User Stories, Product Roadmap, Market Research",Associate Degree,Product Manager
+George Brown,5,"Employee Relations, Conflict Resolution, Performance Management, C++, JavaScript, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Masters,HR Manager
+Ethan Anderson,9,"Conflict Resolution, Performance Management, Communication, Python, HR Policies, Machine Learning, Onboarding",PhD,HR Manager
+Fiona Smith,15,"UI/UX, Illustrator, Creativity, Product Lifecycle, Web Design, Adobe Creative Suite, Market Research, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Emily Miller,1,"Marketing, CRM, Customer Relationship Management, C++, JavaScript, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Fiona Johnson,1,"CRM, Customer Relationship Management, Lead Generation, Algorithms, Communication, Salesforce, React, Cold Calling",Masters,Sales Representative
+David Garcia,1,"CSS, Communication, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Fiona Garcia,0,"Git, Data Analytics, CSS, Leadership, Python, Docker, Node.js",Bachelors,Software Engineer
+Fiona Jones,4,"UI/UX, Figma, Illustrator, Web Design, Adobe Creative Suite, NumPy, InDesign, Photoshop, Data Visualization",Masters,Graphic Designer
+Bob Anderson,14,"UI/UX, Illustrator, Creativity, Adobe Creative Suite, Python, PyTorch, Typography",PhD,Graphic Designer
+Hannah Smith,10,"Deep Learning, Employee Relations, NLP, Python, Statistics, PyTorch, Machine Learning, Onboarding",Masters,Data Scientist
+Ethan Martinez,5,"Lead Generation, Pandas, R, Communication, Statistics, SQL, NumPy, PyTorch, Machine Learning, Data Visualization",Bachelors,Data Scientist
+Charlie Williams,12,"Conflict Resolution, Employee Relations, Performance Management, Creativity, Communication, Talent Acquisition, HR Policies, InDesign, Onboarding, Recruiting",Associate Degree,HR Manager
+Ethan Davis,5,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Adobe Creative Suite, SQL, Agile, Product Roadmap, Market Research, Typography",Associate Degree,Product Manager
+Jane Williams,11,"Visual Arts, Pandas, Python, Adobe Creative Suite, PyTorch, Machine Learning, TensorFlow, Data Visualization",PhD,Data Scientist
+Diana Brown,12,"Deep Learning, NLP, User Stories, Python, SQL, NumPy, Agile, PyTorch, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+George Williams,1,"Employee Relations, Conflict Resolution, Performance Management, Data Visualization, Communication, Talent Acquisition, PyTorch, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Emily Johnson,6,"Java, C++, Leadership, Python, Node.js, SQL, Data Structures, Market Research",Bachelors,Software Engineer
+Hannah Brown,5,"Marketing, Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, SQL, Cold Calling",Bachelors,Product Manager
+Emily Rodriguez,14,"Figma, Visual Arts, Illustrator, Recruiting, Adobe Creative Suite, Talent Acquisition, Photoshop, Typography",Bachelors,Graphic Designer
+Hannah Johnson,13,"CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Python, Salesforce, TensorFlow, Negotiation, Cold Calling",Bachelors,Sales Representative
+George Jones,3,"Data Analytics, Cold Calling, Lead Generation, Leadership, User Stories, Product Lifecycle, Agile, Product Roadmap, Market Research, Scrum",Masters,Product Manager
+Charlie Williams,7,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, SQL, Agile, Salesforce, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Hannah Miller,8,"Data Analytics, Stakeholder Management, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, HR Policies, Recruiting",Bachelors,Product Manager
+John Rodriguez,4,"Employee Relations, Pandas, R, Python, SQL, NumPy, Talent Acquisition",Masters,Data Scientist
+John Miller,8,"Git, Marketing, Java, JavaScript, Docker, Node.js, SQL, Salesforce, Data Structures",Bachelors,Software Engineer
+John Jones,5,"Git, CSS, C++, Statistics, Docker, Node.js, SQL",Bachelors,Software Engineer
+Fiona Smith,2,"Marketing, Data Analytics, CRM, Customer Relationship Management, Lead Generation, Communication, Agile, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Hannah Johnson,10,"Marketing, UI/UX, Illustrator, Creativity, Web Design, Photoshop, Negotiation",Masters,Graphic Designer
+Diana Rodriguez,10,"Algorithms, CSS, Java, Data Structures, SQL, Node.js, Agile, React",Masters,Software Engineer
+Sarah Jones,6,"Figma, C++, JavaScript, HTML, Docker, SQL, Node.js, React, Data Structures, Photoshop",Bachelors,Software Engineer
+Sarah Anderson,15,"Git, Java, JavaScript, Communication, Docker, Node.js, Salesforce, Data Structures",Masters,Software Engineer
+Michael Rodriguez,10,"Employee Relations, Performance Management, Data Visualization, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",High School,HR Manager
+Jane Brown,1,"Data Analytics, Stakeholder Management, Pandas, R, User Stories, SQL, Agile, Product Roadmap, Scrum",Bachelors,Product Manager
+Jane Davis,11,"Marketing, CRM, Customer Relationship Management, Lead Generation, Performance Management, Communication, Sales Pitch, Salesforce, Onboarding, Negotiation, Cold Calling",Masters,Sales Representative
+Hannah Martinez,12,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Web Design, Adobe Creative Suite, Python, NumPy, InDesign, Typography",Masters,Graphic Designer
+Charlie Martinez,5,"Marketing, Java, JavaScript, Python, Node.js, SQL, Negotiation",Bachelors,Software Engineer
+Sarah Brown,11,"Stakeholder Management, Employee Relations, Performance Management, User Stories, Agile, Market Research, Scrum",Bachelors,Product Manager
+Alice Brown,1,"Marketing, Customer Relationship Management, Lead Generation, Employee Relations, Communication, Sales Pitch, Recruiting, Negotiation, Cold Calling",Bachelors,Sales Representative
+John Davis,14,"Data Analytics, Figma, Stakeholder Management, Leadership, Product Lifecycle, Creativity, SQL, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Charlie Martinez,2,"Figma, HTML, Python, Docker, SQL, React, Typography",Masters,Software Engineer
+Jane Martinez,1,"CSS, C++, JavaScript, Sales Pitch, Docker, React, Data Structures, Negotiation",Bachelors,Software Engineer
+Bob Williams,0,"Marketing, Deep Learning, R, Communication, Python, SQL, NumPy, PyTorch, TensorFlow",Bachelors,Data Scientist
+Jane Miller,0,"Figma, Visual Arts, Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Associate Degree,HR Manager
+Fiona Brown,9,"Conflict Resolution, R, NLP, Performance Management, SQL, NumPy, PyTorch, Data Visualization",Bachelors,Data Scientist
+George Davis,4,"Deep Learning, Algorithms, JavaScript, Python, Docker, Node.js, SQL, NumPy, React, Data Structures",Bachelors,Software Engineer
+Michael Davis,3,"Algorithms, Pandas, Java, C++, HTML, Python, Docker, SQL, React, Machine Learning",Masters,Software Engineer
+Ethan Williams,2,"Git, Employee Relations, Algorithms, CSS, Java, C++, Python, Node.js, SQL, React, Recruiting",Bachelors,Software Engineer
+Emily Rodriguez,0,"Git, CSS, Java, NLP, JavaScript, HTML, Python, Docker, SQL",Bachelors,Software Engineer
+Emily Jones,0,"Data Analytics, Algorithms, CSS, Java, C++, JavaScript, Docker, SQL, Node.js, Scrum",Masters,Software Engineer
+Michael Williams,8,"Figma, Visual Arts, Conflict Resolution, Employee Relations, Performance Management, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Sarah Anderson,2,"Git, Conflict Resolution, Algorithms, Java, C++, Communication, Node.js, Data Structures",Bachelors,Software Engineer
+Jane Williams,5,"Deep Learning, Conflict Resolution, Employee Relations, Performance Management, Communication, NumPy, Talent Acquisition, HR Policies, Onboarding, Recruiting",Associate Degree,HR Manager
+Ethan Rodriguez,6,"Pandas, Leadership, User Stories, Product Lifecycle, SQL, Product Roadmap, TensorFlow, Scrum",Bachelors,Product Manager
+Charlie Wilson,6,"UI/UX, Figma, Visual Arts, Illustrator, Adobe Creative Suite, Node.js, Data Structures, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Michael Brown,3,"Git, Figma, CSS, Java, JavaScript, Python, Node.js, Data Structures, Photoshop",Bachelors,Software Engineer
+George Jones,12,"Employee Relations, Conflict Resolution, Performance Management, Data Visualization, Communication, Talent Acquisition, HR Policies, Machine Learning, Onboarding, Recruiting",Associate Degree,HR Manager
+Ethan Wilson,7,"Employee Relations, Performance Management, JavaScript, Communication, Docker, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Sarah Garcia,7,"Deep Learning, Visual Arts, NLP, Python, NumPy, InDesign, Data Visualization",Associate Degree,Data Scientist
+Charlie Anderson,14,"Deep Learning, Figma, Visual Arts, Pandas, NLP, Python, PyTorch, TensorFlow",Bachelors,Data Scientist
+Jane Johnson,0,"Employee Relations, Illustrator, Performance Management, Creativity, Communication, HR Policies, Onboarding, Talent Acquisition",High School,HR Manager
+Charlie Anderson,9,"Data Analytics, Stakeholder Management, Algorithms, Leadership, User Stories, Product Lifecycle, SQL, React, Market Research",Bachelors,Product Manager
+Jane Brown,6,"Deep Learning, Customer Relationship Management, Pandas, R, NLP, Python, Statistics, Sales Pitch, Machine Learning, TensorFlow",Bachelors,Data Scientist
+Charlie Jones,9,"Performance Management, Communication, SQL, Talent Acquisition, Data Structures, Onboarding, Recruiting",Bachelors,HR Manager
+David Anderson,7,"UI/UX, Figma, Visual Arts, Illustrator, User Stories, Creativity, Web Design, SQL, InDesign",Associate Degree,Graphic Designer
+Jane Miller,8,"Employee Relations, Performance Management, R, Communication, SQL, HR Policies, Talent Acquisition",Masters,HR Manager
+Charlie Brown,14,"Git, Stakeholder Management, User Stories, SQL, Agile, Product Roadmap, Scrum",Bachelors,Product Manager
+Alice Davis,0,"Figma, Visual Arts, Illustrator, Web Design, Sales Pitch, InDesign, Photoshop, Negotiation",Masters,Graphic Designer
+Michael Garcia,12,"Employee Relations, Conflict Resolution, Performance Management, Web Design, Communication, HR Policies, InDesign, Onboarding, Talent Acquisition",Masters,HR Manager
+Ethan Jones,3,"Marketing, CRM, Stakeholder Management, Lead Generation, Communication, Sales Pitch, Scrum, Negotiation, Cold Calling",Associate Degree,Sales Representative
+John Miller,7,"UI/UX, Figma, Visual Arts, Illustrator, Pandas, Creativity, Web Design, SQL, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Michael Smith,1,"Git, Algorithms, Java, Leadership, HTML, Python, Docker, Agile, Data Structures",PhD,Software Engineer
+John Johnson,0,"Visual Arts, Conflict Resolution, Employee Relations, Performance Management, Creativity, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Emily Williams,8,"Conflict Resolution, Algorithms, CSS, Java, C++, HTML, Python, Communication, Node.js, Data Structures",Bachelors,Software Engineer
+Sarah Anderson,4,"Marketing, CRM, Typography, Customer Relationship Management, Communication, Sales Pitch, Salesforce, Photoshop, Negotiation, Cold Calling",Bachelors,Sales Representative
+Fiona Davis,13,"Figma, Visual Arts, Illustrator, Creativity, Web Design, Adobe Creative Suite, Python, Data Visualization, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Bob Brown,12,"Deep Learning, R, NLP, Recruiting, SQL, HR Policies, Machine Learning, TensorFlow, Data Visualization",Associate Degree,Data Scientist
+John Brown,4,"Git, C++, JavaScript, Python, Docker, SQL, Adobe Creative Suite, React, Photoshop",Bachelors,Software Engineer
+George Anderson,3,"Employee Relations, Conflict Resolution, CSS, Performance Management, Communication, Node.js, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Fiona Miller,5,"Marketing, UI/UX, Figma, Illustrator, Creativity, Web Design, Adobe Creative Suite, InDesign, Photoshop, Cold Calling",High School,Graphic Designer
+Hannah Johnson,5,"Pandas, R, Performance Management, Communication, Statistics, NumPy, Data Visualization",PhD,Data Scientist
+Emily Jones,13,"Customer Relationship Management, C++, JavaScript, HTML, Python, Data Structures, Cold Calling",Bachelors,Software Engineer
+Fiona Johnson,9,"Conflict Resolution, Employee Relations, Performance Management, Product Lifecycle, Recruiting, Communication, Agile, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Emily Williams,0,"Employee Relations, Conflict Resolution, Performance Management, Communication, NumPy, Machine Learning, Onboarding, Talent Acquisition",Bachelors,HR Manager
+John Jones,12,"Deep Learning, Pandas, Algorithms, C++, Statistics, Machine Learning, Data Visualization",Bachelors,Data Scientist
+Jane Smith,4,"Figma, Illustrator, Creativity, Adobe Creative Suite, Statistics, InDesign, Photoshop, TensorFlow",Bachelors,Graphic Designer
+Hannah Martinez,7,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Communication, Sales Pitch, Product Roadmap",Masters,Product Manager
+Diana Martinez,7,"Marketing, Customer Relationship Management, Visual Arts, Lead Generation, Web Design, Communication, Sales Pitch, Negotiation, Cold Calling",Associate Degree,Sales Representative
+George Miller,0,"Conflict Resolution, Employee Relations, Performance Management, Communication, Talent Acquisition, HR Policies, Machine Learning, TensorFlow, Onboarding, Recruiting",Masters,HR Manager
+Diana Jones,12,"Git, Conflict Resolution, Java, C++, JavaScript, HTML, Python, Docker, SQL, Node.js, Talent Acquisition",Bachelors,Software Engineer
+John Williams,4,"CRM, Customer Relationship Management, Visual Arts, Lead Generation, Sales Pitch, Adobe Creative Suite, Cold Calling",Bachelors,Sales Representative
+Fiona Garcia,12,"Conflict Resolution, Employee Relations, Java, Communication, Data Structures, HR Policies, Onboarding",Masters,HR Manager
+Michael Johnson,7,"Git, CRM, CSS, Java, C++, JavaScript, Communication, Python, Docker, SQL, React",Masters,Software Engineer
+Diana Rodriguez,2,"Deep Learning, Illustrator, Pandas, InDesign, NLP, SQL, PyTorch, Machine Learning",Bachelors,Data Scientist
+Ethan Jones,2,"Git, Visual Arts, Illustrator, Java, Creativity, Web Design, Adobe Creative Suite, InDesign, Photoshop",Masters,Graphic Designer
+Diana Miller,1,"UI/UX, Visual Arts, Illustrator, Pandas, NLP, InDesign, Photoshop",Masters,Graphic Designer
+Diana Rodriguez,3,"Cold Calling, CRM, R, Statistics, Python, SQL, PyTorch, Data Visualization",Masters,Data Scientist
+George Brown,1,"Data Analytics, Stakeholder Management, Leadership, JavaScript, Python, SQL, Agile, Market Research, Scrum",Associate Degree,Product Manager
+Charlie Johnson,8,"UI/UX, Figma, Visual Arts, Illustrator, Conflict Resolution, Creativity, Web Design, Recruiting, InDesign, Photoshop, Typography",High School,Graphic Designer
+Alice Smith,7,"Stakeholder Management, Pandas, Leadership, User Stories, Product Lifecycle, NLP, SQL, Agile, Product Roadmap, Market Research",Bachelors,Product Manager
+Emily Brown,10,"Git, Algorithms, CSS, C++, NLP, Data Structures, Docker, NumPy, React",Bachelors,Software Engineer
+Ethan Johnson,4,"Data Analytics, Algorithms, CSS, C++, JavaScript, Product Lifecycle, HTML, Docker, React, Data Structures",Associate Degree,Software Engineer
+Charlie Johnson,14,"Deep Learning, Lead Generation, Statistics, SQL, PyTorch, Salesforce, Data Visualization",Masters,Data Scientist
+Emily Brown,3,"UI/UX, Figma, Visual Arts, Performance Management, Web Design, Recruiting, Typography",Masters,Graphic Designer
+Sarah Martinez,0,"Data Analytics, Typography, Figma, Stakeholder Management, Leadership, User Stories, Product Lifecycle, SQL, Market Research, Scrum",Masters,Product Manager
+John Anderson,8,"Conflict Resolution, Pandas, R, NLP, Performance Management, Python, SQL, NumPy, PyTorch, TensorFlow, Data Visualization",Bachelors,Data Scientist
+David Jones,13,"UI/UX, Visual Arts, Performance Management, Web Design, Talent Acquisition, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Bob Smith,8,"Employee Relations, Illustrator, Performance Management, Communication, Adobe Creative Suite, Talent Acquisition, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Jane Johnson,7,"Git, Algorithms, C++, JavaScript, HTML, Python, Communication, SQL, HR Policies",Bachelors,Software Engineer
+Fiona Williams,13,"Marketing, Data Analytics, Customer Relationship Management, Stakeholder Management, User Stories, Product Lifecycle, SQL, Product Roadmap, Market Research, Scrum",Associate Degree,Product Manager
+Emily Davis,14,"Data Analytics, Customer Relationship Management, Stakeholder Management, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Negotiation, Scrum",Associate Degree,Product Manager
+Diana Anderson,10,"Stakeholder Management, Illustrator, InDesign, Leadership, User Stories, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Diana Davis,13,"Data Analytics, Visual Arts, User Stories, Adobe Creative Suite, SQL, Agile, Market Research, Scrum",Masters,Product Manager
+Hannah Jones,10,"UI/UX, Illustrator, Java, JavaScript, Creativity, Web Design, Photoshop",Masters,Graphic Designer
+Hannah Johnson,14,"Conflict Resolution, Employee Relations, Performance Management, Recruiting, Communication, Agile, Product Roadmap, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+David Martinez,13,"Deep Learning, Visual Arts, R, NLP, Statistics, Python, SQL, Typography",Masters,Data Scientist
+Bob Wilson,3,"Conflict Resolution, Performance Management, Web Design, Communication, InDesign, Onboarding, Talent Acquisition",Masters,HR Manager
+Hannah Johnson,8,"Marketing, Customer Relationship Management, Lead Generation, Pandas, Sales Pitch, PyTorch, Negotiation",Masters,Sales Representative
+Bob Johnson,12,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Statistics, Salesforce, Data Visualization, Negotiation, Cold Calling",Masters,Sales Representative
+Sarah Johnson,8,"Employee Relations, Performance Management, Leadership, Communication, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Sarah Anderson,10,"Marketing, CRM, Customer Relationship Management, Lead Generation, Conflict Resolution, Sales Pitch, Onboarding, Negotiation, Cold Calling",Bachelors,Sales Representative
+John Wilson,10,"Marketing, CRM, Typography, Lead Generation, Creativity, Communication, Sales Pitch, Negotiation, Cold Calling",Masters,Sales Representative
+Emily Rodriguez,8,"Data Analytics, Pandas, Leadership, Product Lifecycle, SQL, NumPy, Product Roadmap, Market Research",Bachelors,Product Manager
+Charlie Martinez,7,"Algorithms, CSS, Communication, Docker, Node.js, SQL, React, Data Structures, Talent Acquisition",High School,Software Engineer
+Bob Wilson,3,"Typography, Conflict Resolution, Employee Relations, Illustrator, Performance Management, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",PhD,HR Manager
+Ethan Smith,14,"CRM, Illustrator, Creativity, Web Design, Adobe Creative Suite, InDesign, Negotiation, Typography",Bachelors,Graphic Designer
+John Williams,4,"Employee Relations, Conflict Resolution, Performance Management, Communication, Python, Statistics, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Hannah Rodriguez,6,"Data Analytics, Figma, Stakeholder Management, Illustrator, Leadership, User Stories, Product Lifecycle, SQL, Product Roadmap",Bachelors,Product Manager
+Sarah Brown,3,"Java, Leadership, JavaScript, Python, Docker, SQL, Scrum",Bachelors,Software Engineer
+David Williams,2,"Illustrator, Algorithms, Java, C++, HTML, Docker, Node.js, Data Structures, Photoshop",Masters,Software Engineer
+Diana Miller,0,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Web Design, Docker, SQL, InDesign, Typography",Masters,Graphic Designer
+David Rodriguez,6,"Conflict Resolution, Employee Relations, Performance Management, R, Communication, NumPy, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+David Smith,13,"Deep Learning, Algorithms, CSS, Java, C++, React, Machine Learning",Masters,Software Engineer
+Diana Brown,9,"Deep Learning, Pandas, NLP, SQL, NumPy, Scrum, Data Visualization",Masters,Data Scientist
+David Brown,7,"CSS, Java, JavaScript, HTML, Python, Docker, Node.js, Product Roadmap, React, Scrum",Masters,Software Engineer
+Michael Garcia,1,"UI/UX, Illustrator, JavaScript, Python, Docker, SQL, Data Structures",Bachelors,Software Engineer
+Ethan Davis,3,"Employee Relations, Conflict Resolution, Performance Management, R, Communication, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+George Miller,10,"Stakeholder Management, Algorithms, User Stories, Product Lifecycle, SQL, Agile, Node.js, Market Research, Scrum",Associate Degree,Product Manager
+Bob Brown,2,"CRM, Customer Relationship Management, Employee Relations, Communication, Sales Pitch, Salesforce, Negotiation, Talent Acquisition",Masters,Sales Representative
+George Williams,11,"UI/UX, Figma, Adobe Creative Suite, PyTorch, Data Visualization, InDesign, Photoshop, Typography",High School,Graphic Designer
+Diana Davis,9,"Data Analytics, Stakeholder Management, Leadership, User Stories, Communication, SQL, Product Roadmap, Talent Acquisition, Market Research, Scrum",Bachelors,Product Manager
+Fiona Martinez,9,"Git, CSS, Docker, Node.js, SQL, Data Visualization",Associate Degree,Software Engineer
+Diana Martinez,4,"Data Analytics, Employee Relations, Conflict Resolution, Performance Management, Communication, Recruiting, Scrum, Talent Acquisition",Masters,HR Manager
+Sarah Martinez,9,"Marketing, CRM, Customer Relationship Management, Lead Generation, Product Lifecycle, Communication, Sales Pitch, Product Roadmap, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Jane Brown,12,"Data Analytics, Stakeholder Management, Conflict Resolution, User Stories, Product Lifecycle, Product Roadmap, Market Research, Onboarding, Scrum",Bachelors,Product Manager
+Alice Davis,9,"Data Analytics, Stakeholder Management, CSS, Leadership, User Stories, Product Lifecycle, Docker, SQL, Agile, Market Research, Scrum",High School,Product Manager
+Ethan Williams,5,"Deep Learning, Pandas, NLP, Statistics, SQL, Talent Acquisition, HR Policies, TensorFlow, Data Visualization",Masters,Data Scientist
+Alice Brown,0,"CRM, Employee Relations, Conflict Resolution, Performance Management, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Associate Degree,HR Manager
+Hannah Johnson,12,"Marketing, UI/UX, CRM, Customer Relationship Management, Lead Generation, Creativity, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+John Garcia,13,"Marketing, CRM, Customer Relationship Management, Algorithms, Communication, Sales Pitch, Python, Cold Calling",Bachelors,Sales Representative
+John Brown,0,"UI/UX, Pandas, R, NLP, Statistics, Python, SQL, NumPy, Adobe Creative Suite, PyTorch, Machine Learning",Bachelors,Data Scientist
+Alice Miller,10,"Lead Generation, Leadership, User Stories, Product Lifecycle, Sales Pitch, Agile, Product Roadmap",Bachelors,Product Manager
+Jane Garcia,8,"Statistics, SQL, PyTorch, InDesign, Photoshop, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Emily Davis,5,"Git, Stakeholder Management, Algorithms, Leadership, Docker, Node.js, React",Bachelors,Software Engineer
+Emily Johnson,13,"Data Analytics, CRM, Customer Relationship Management, Stakeholder Management, Leadership, Product Lifecycle, Agile, Scrum",Associate Degree,Product Manager
+Diana Johnson,14,"Data Analytics, Algorithms, CSS, HTML, Python, SQL, Data Structures, Scrum",Bachelors,Software Engineer
+Charlie Brown,15,"R, NLP, Statistics, Python, SQL, React, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+Michael Davis,5,"Git, Deep Learning, Algorithms, CSS, JavaScript, Docker, Data Structures, Data Visualization",Bachelors,Software Engineer
+Fiona Williams,7,"Stakeholder Management, Conflict Resolution, Employee Relations, Performance Management, HR Policies, Market Research, Onboarding, Talent Acquisition",High School,HR Manager
+Jane Martinez,7,"UI/UX, Figma, Creativity, Product Lifecycle, Web Design, Adobe Creative Suite, Agile, InDesign, Typography",Masters,Graphic Designer
+Jane Miller,8,"Deep Learning, Pandas, Leadership, Python, Statistics, SQL, NumPy, PyTorch, Machine Learning, TensorFlow, Scrum",Associate Degree,Data Scientist
+Jane Davis,15,"Marketing, Figma, Illustrator, Creativity, Web Design, Communication, Adobe Creative Suite, InDesign, Typography",Bachelors,Graphic Designer
+Diana Anderson,14,"Data Analytics, CRM, Stakeholder Management, Product Lifecycle, Sales Pitch, SQL, Market Research",Masters,Product Manager
+Michael Anderson,8,"Conflict Resolution, Performance Management, User Stories, Communication, Market Research, Onboarding, Recruiting",Masters,HR Manager
+Sarah Rodriguez,1,"Visual Arts, Java, JavaScript, Creativity, Adobe Creative Suite, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Charlie Williams,7,"Figma, Visual Arts, Creativity, Web Design, Adobe Creative Suite, NumPy, Photoshop, TensorFlow, Typography",High School,Graphic Designer
+George Anderson,0,"Data Analytics, Stakeholder Management, Conflict Resolution, Leadership, Product Lifecycle, Communication, SQL, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Jane Rodriguez,6,"Marketing, CRM, Customer Relationship Management, Lead Generation, Conflict Resolution, Performance Management, Communication, Cold Calling",Bachelors,Sales Representative
+Sarah Martinez,12,"UI/UX, Visual Arts, Illustrator, Conflict Resolution, Creativity, InDesign, Talent Acquisition",Masters,Graphic Designer
+Ethan Brown,9,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Python, HTML, Negotiation, Cold Calling",Masters,Sales Representative
+Hannah Rodriguez,5,"Conflict Resolution, Employee Relations, Algorithms, Performance Management, Communication, Node.js, Talent Acquisition, Recruiting",Bachelors,HR Manager
+Emily Williams,10,"Data Analytics, Stakeholder Management, Leadership, Product Lifecycle, SQL, React, Market Research",Bachelors,Product Manager
+Alice Martinez,2,"Marketing, CRM, Deep Learning, Customer Relationship Management, Lead Generation, Pandas, Sales Pitch, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Alice Anderson,6,"Marketing, CRM, Customer Relationship Management, Lead Generation, Salesforce, PyTorch, TensorFlow, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Charlie Williams,14,"Data Analytics, Deep Learning, Stakeholder Management, R, Product Lifecycle, Agile, Product Roadmap",Associate Degree,Product Manager
+Hannah Brown,8,"Data Analytics, Lead Generation, User Stories, Sales Pitch, SQL, Agile, Product Roadmap, Market Research",Bachelors,Product Manager
+Michael Jones,9,"Employee Relations, Performance Management, Leadership, Product Lifecycle, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+George Garcia,0,"Visual Arts, Employee Relations, Conflict Resolution, Performance Management, Web Design, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+John Johnson,8,"Marketing, CRM, Customer Relationship Management, Lead Generation, Pandas, Communication, Sales Pitch, Salesforce, Machine Learning, Negotiation, Cold Calling",Bachelors,Sales Representative
+Hannah Johnson,14,"CRM, Customer Relationship Management, Lead Generation, Communication, SQL, Salesforce, TensorFlow, Cold Calling",Bachelors,Sales Representative
+Bob Rodriguez,10,"Employee Relations, Conflict Resolution, JavaScript, HTML, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Fiona Rodriguez,13,"Git, Algorithms, HTML, Python, SQL, Product Roadmap, React, Data Structures, Scrum",Bachelors,Software Engineer
+Jane Johnson,11,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Web Design, Adobe Creative Suite, SQL, TensorFlow",Bachelors,Graphic Designer
+Fiona Jones,14,"Deep Learning, Pandas, SQL, NumPy, Scrum, PyTorch, Market Research, Machine Learning, Data Visualization",Bachelors,Data Scientist
+Hannah Garcia,2,"Marketing, CRM, Customer Relationship Management, Lead Generation, Performance Management, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",High School,Sales Representative
+Emily Johnson,6,"Stakeholder Management, Performance Management, Leadership, Product Lifecycle, SQL, Market Research, Onboarding, Scrum",Associate Degree,Product Manager
+George Miller,15,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Adobe Creative Suite, Photoshop, Negotiation, Cold Calling",Bachelors,Sales Representative
+Ethan Anderson,13,"Deep Learning, Pandas, NLP, Creativity, Python, NumPy, PyTorch, Photoshop, TensorFlow, Data Visualization",PhD,Data Scientist
+Ethan Martinez,14,"CSS, Java, JavaScript, HTML, Python, Docker, TensorFlow",Bachelors,Software Engineer
+David Anderson,4,"Customer Relationship Management, Pandas, R, NLP, Salesforce, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Diana Anderson,11,"Lead Generation, Employee Relations, Conflict Resolution, Performance Management, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Jane Rodriguez,15,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Product Lifecycle, SQL, InDesign",Bachelors,Graphic Designer
+Bob Smith,8,"Marketing, CRM, Customer Relationship Management, Lead Generation, JavaScript, Communication, Sales Pitch, Docker, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Ethan Johnson,1,"Data Analytics, Stakeholder Management, Leadership, User Stories, SQL, Agile, Product Roadmap, NumPy, PyTorch, Market Research, Scrum",High School,Product Manager
+Ethan Brown,6,"Employee Relations, Conflict Resolution, Performance Management, Recruiting, Scrum, HR Policies, Market Research, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Diana Martinez,3,"Git, CSS, Java, JavaScript, SQL, React, Data Structures, TensorFlow",Masters,Software Engineer
+John Williams,14,"UI/UX, Figma, Visual Arts, Creativity, Web Design, Adobe Creative Suite, PyTorch, Data Visualization, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Diana Davis,9,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Web Design, Adobe Creative Suite, Python, Machine Learning, Photoshop",Bachelors,Graphic Designer
+Hannah Wilson,2,"Figma, Creativity, Adobe Creative Suite, Statistics, SQL, Photoshop, Typography",Masters,Graphic Designer
+Hannah Rodriguez,8,"Data Analytics, Pandas, Leadership, User Stories, Statistics, SQL, Market Research",Bachelors,Product Manager
+Diana Wilson,7,"Stakeholder Management, C++, User Stories, Product Lifecycle, JavaScript, SQL, Agile, Product Roadmap, Market Research",High School,Product Manager
+Bob Garcia,3,"Deep Learning, R, NLP, C++, Python, Statistics, NumPy, React, TensorFlow, Data Visualization",Bachelors,Data Scientist
+Hannah Williams,1,"Algorithms, Java, C++, HTML, Adobe Creative Suite, Node.js, SQL, React, Typography",Bachelors,Software Engineer
+David Miller,5,"Marketing, CRM, Customer Relationship Management, Lead Generation, Conflict Resolution, Performance Management, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Sarah Miller,12,"Pandas, NLP, Product Lifecycle, Statistics, Python, TensorFlow, Scrum",Bachelors,Data Scientist
+Alice Rodriguez,7,"Data Analytics, Stakeholder Management, Employee Relations, Leadership, User Stories, Product Lifecycle, Agile, Product Roadmap, HR Policies, Market Research",Bachelors,Product Manager
+John Johnson,2,"Customer Relationship Management, Conflict Resolution, Employee Relations, Communication, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Charlie Garcia,12,"UI/UX, Visual Arts, Conflict Resolution, Performance Management, Communication, HR Policies, Talent Acquisition",Masters,HR Manager
+Emily Smith,2,"Git, Stakeholder Management, Algorithms, Java, C++, HTML, Python, SQL, React, Data Structures",Bachelors,Software Engineer
+David Miller,11,"CRM, Customer Relationship Management, Sales Pitch, Statistics, Salesforce, TensorFlow, Negotiation",Associate Degree,Sales Representative
+Diana Garcia,0,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Communication, SQL, Agile, HR Policies",Bachelors,Product Manager
+Ethan Brown,8,"Employee Relations, Conflict Resolution, Performance Management, Communication, Recruiting, Python, Data Structures, HR Policies, Onboarding, Talent Acquisition",Masters,HR Manager
+Fiona Davis,12,"Deep Learning, Pandas, R, NLP, Python, Adobe Creative Suite, NumPy, Machine Learning, Photoshop, TensorFlow, Data Visualization",Bachelors,Data Scientist
+John Brown,11,"Stakeholder Management, Conflict Resolution, Employee Relations, Performance Management, Product Lifecycle, Communication, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Ethan Miller,11,"Data Analytics, Figma, Stakeholder Management, Product Lifecycle, Adobe Creative Suite, SQL, Agile, Market Research, Scrum",PhD,Product Manager
+Fiona Davis,15,"Pandas, C++, NumPy, PyTorch, React, Machine Learning, TensorFlow",Masters,Data Scientist
+Hannah Martinez,7,"Typography, Employee Relations, Conflict Resolution, Performance Management, Web Design, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Bachelors,HR Manager
+Jane Johnson,7,"Deep Learning, Employee Relations, Pandas, R, Communication, Statistics, Python, SQL, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+Diana Rodriguez,15,"Marketing, Data Analytics, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Salesforce, Market Research, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Diana Smith,3,"Conflict Resolution, Employee Relations, User Stories, Communication, Talent Acquisition, Product Roadmap, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Michael Brown,11,"Git, Conflict Resolution, Employee Relations, Performance Management, Java, Communication, Recruiting, HR Policies, Onboarding, Talent Acquisition",Associate Degree,HR Manager
+Alice Rodriguez,4,"Marketing, CRM, Customer Relationship Management, Stakeholder Management, Lead Generation, Communication, Sales Pitch, Scrum, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Sarah Rodriguez,6,"Figma, Visual Arts, NLP, Creativity, Web Design, Adobe Creative Suite, Python, Photoshop",Associate Degree,Graphic Designer
+Sarah Smith,7,"Deep Learning, Pandas, Performance Management, NLP, Python, Statistics, PyTorch, TensorFlow, Recruiting",Masters,Data Scientist
+Michael Jones,4,"Git, UI/UX, Illustrator, Adobe Creative Suite, Data Structures, InDesign, Photoshop",Associate Degree,Graphic Designer
+Charlie Rodriguez,4,"Conflict Resolution, Performance Management, Recruiting, NumPy, PyTorch, HR Policies, Talent Acquisition",Bachelors,HR Manager
+George Jones,0,"Git, JavaScript, Communication, Python, Docker, SQL, Talent Acquisition",Masters,Software Engineer
+Michael Miller,5,"Algorithms, Java, C++, JavaScript, R, HTML, Python, Node.js, React",Bachelors,Software Engineer
+Charlie Rodriguez,8,"Marketing, CRM, Customer Relationship Management, Lead Generation, Product Lifecycle, Communication, Sales Pitch, Agile, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Emily Miller,9,"UI/UX, Figma, Visual Arts, Illustrator, Conflict Resolution, Web Design, Communication, Adobe Creative Suite, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Diana Garcia,14,"Leadership, SQL, Machine Learning, Product Roadmap, Data Visualization, Market Research, Scrum",Bachelors,Product Manager
+Emily Martinez,7,"Git, Performance Management, C++, JavaScript, HTML, Python, Node.js, SQL, HR Policies, React, Data Structures",PhD,Software Engineer
+Diana Davis,15,"CRM, Conflict Resolution, Employee Relations, Performance Management, Communication, Talent Acquisition, HR Policies, Onboarding, Negotiation, Recruiting",Masters,HR Manager
+Emily Davis,8,"Deep Learning, NLP, Leadership, Statistics, Python, SQL, PyTorch, Market Research, TensorFlow",Associate Degree,Data Scientist
+Charlie Rodriguez,12,"UI/UX, Data Analytics, Figma, Visual Arts, Illustrator, Creativity, Web Design, Adobe Creative Suite, Market Research, InDesign, Photoshop",PhD,Graphic Designer
+Hannah Anderson,14,"Data Analytics, Stakeholder Management, Leadership, HTML, SQL, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Sarah Davis,10,"Marketing, UI/UX, CRM, Customer Relationship Management, Lead Generation, Web Design, Communication, Sales Pitch, Salesforce, Negotiation",Bachelors,Sales Representative
+Hannah Anderson,13,"Conflict Resolution, Employee Relations, Illustrator, Performance Management, Communication, Recruiting, HR Policies, Photoshop, Onboarding, Talent Acquisition",Masters,HR Manager
+Michael Smith,1,"Customer Relationship Management, Pandas, R, SQL, PyTorch, Negotiation, Data Visualization",High School,Data Scientist
+Jane Rodriguez,4,"Git, Conflict Resolution, Employee Relations, Docker, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Fiona Anderson,13,"Data Analytics, Stakeholder Management, Illustrator, Leadership, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Photoshop, Scrum",Bachelors,Product Manager
+Sarah Johnson,6,"Data Analytics, Employee Relations, Conflict Resolution, Performance Management, Product Lifecycle, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Masters,HR Manager
+Jane Smith,7,"Stakeholder Management, Leadership, User Stories, SQL, Agile, Product Roadmap, Node.js, React, Market Research, Scrum",Bachelors,Product Manager
+Ethan Rodriguez,15,"Marketing, CRM, Customer Relationship Management, Visual Arts, Lead Generation, Illustrator, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Ethan Anderson,11,"UI/UX, Figma, Creativity, Web Design, Adobe Creative Suite, Agile, Product Roadmap, InDesign, Typography",Masters,Graphic Designer
+Ethan Brown,1,"Marketing, CRM, Lead Generation, C++, SQL, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+George Williams,14,"UI/UX, Figma, Visual Arts, Stakeholder Management, Illustrator, Leadership, Creativity, Web Design, Photoshop, Typography",Bachelors,Graphic Designer
+Jane Smith,2,"Deep Learning, Figma, R, NLP, Web Design, Python, Statistics, SQL, PyTorch, Machine Learning, Data Visualization",Bachelors,Data Scientist
+Hannah Anderson,7,"Algorithms, Java, Leadership, Product Lifecycle, SQL, Agile, Product Roadmap, Market Research, Scrum",Bachelors,Product Manager
+Emily Anderson,7,"Marketing, CRM, Performance Management, Communication, Sales Pitch, Salesforce, Onboarding, Negotiation, Cold Calling",Bachelors,Sales Representative
+John Brown,14,"UI/UX, Figma, Visual Arts, Illustrator, Leadership, Web Design, Adobe Creative Suite, Product Roadmap, InDesign, Typography",Bachelors,Graphic Designer
+Bob Jones,13,"Figma, Illustrator, Adobe Creative Suite, Machine Learning, SQL, InDesign, Photoshop",Associate Degree,Graphic Designer
+Diana Garcia,14,"UI/UX, Visual Arts, Illustrator, User Stories, Web Design, Adobe Creative Suite, Agile, Photoshop, Typography",Bachelors,Graphic Designer
+John Garcia,0,"UI/UX, Visual Arts, Leadership, Creativity, Web Design, Adobe Creative Suite, Market Research, InDesign, Photoshop",Associate Degree,Graphic Designer
+John Rodriguez,7,"Data Analytics, Stakeholder Management, Employee Relations, User Stories, Product Roadmap, Talent Acquisition, Market Research, Scrum",Masters,Product Manager
+Ethan Williams,3,"Employee Relations, Java, C++, JavaScript, HTML, SQL, React, Data Structures, Onboarding",Bachelors,Software Engineer
+John Davis,10,"Employee Relations, Performance Management, Communication, Recruiting, HR Policies, Onboarding, Negotiation, Talent Acquisition",PhD,HR Manager
+Fiona Smith,0,"C++, User Stories, HTML, Data Structures, SQL, Product Roadmap, React",PhD,Software Engineer
+Fiona Johnson,13,"Git, Deep Learning, CSS, JavaScript, SQL, Node.js, Data Visualization",Masters,Software Engineer
+Bob Anderson,0,"Marketing, CRM, Customer Relationship Management, Communication, Scrum, Salesforce, Market Research, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Alice Miller,1,"UI/UX, Figma, Visual Arts, Illustrator, Web Design, Python, React, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Michael Johnson,12,"Stakeholder Management, Conflict Resolution, Leadership, SQL, Agile, Product Roadmap, HR Policies, Market Research",Bachelors,Product Manager
+Sarah Smith,3,"Marketing, CRM, Customer Relationship Management, Lead Generation, Pandas, Communication, Sales Pitch, SQL, Salesforce, Negotiation",Bachelors,Sales Representative
+Emily Smith,1,"Marketing, CRM, Customer Relationship Management, Python, NumPy, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Sarah Garcia,4,"Data Analytics, Java, Leadership, JavaScript, SQL, Agile, Scrum",Bachelors,Product Manager
+Bob Garcia,4,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, HTML, Python, SQL, Product Roadmap, Market Research, Scrum",Masters,Product Manager
+Sarah Garcia,8,"Lead Generation, CSS, Java, JavaScript, HTML, Python, Docker, Node.js, SQL, Data Structures, Cold Calling",Bachelors,Software Engineer
+Bob Martinez,11,"UI/UX, Figma, Visual Arts, Stakeholder Management, Illustrator, Web Design, Adobe Creative Suite, Agile, InDesign, Photoshop",Associate Degree,Graphic Designer
+Ethan Jones,2,"Algorithms, CSS, Java, C++, JavaScript, R, Python, Docker, SQL, React",Masters,Software Engineer
+Bob Rodriguez,6,"Marketing, CRM, Stakeholder Management, Lead Generation, User Stories, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Sarah Brown,3,"Conflict Resolution, R, NLP, Statistics, Python, NumPy, HR Policies",Masters,Data Scientist
+Hannah Jones,3,"Marketing, CRM, Deep Learning, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Salesforce, Data Visualization, Negotiation, Cold Calling",Bachelors,Sales Representative
+David Rodriguez,12,"UI/UX, Pandas, R, Web Design, SQL, NumPy, PyTorch, Machine Learning",Bachelors,Data Scientist
+George Smith,0,"Deep Learning, Customer Relationship Management, Lead Generation, Sales Pitch, Salesforce, Machine Learning, Negotiation",Masters,Sales Representative
+John Davis,8,"Deep Learning, Stakeholder Management, User Stories, Product Lifecycle, SQL, Agile, NumPy, Market Research, Scrum",Associate Degree,Product Manager
+Diana Wilson,0,"Git, Figma, Java, JavaScript, Python, Docker, Data Structures, Photoshop",Bachelors,Software Engineer
+Sarah Jones,1,"Git, CRM, Customer Relationship Management, Communication, Sales Pitch, Salesforce, React",Masters,Sales Representative
+Bob Martinez,7,"CSS, R, Data Structures, Python, Docker, SQL, React",PhD,Software Engineer
+Sarah Garcia,0,"Data Analytics, User Stories, Product Lifecycle, Statistics, Machine Learning, Agile, Product Roadmap, Market Research",Bachelors,Product Manager
+Bob Johnson,11,"Conflict Resolution, Employee Relations, Communication, Statistics, Talent Acquisition, PyTorch, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Diana Martinez,14,"Stakeholder Management, Leadership, User Stories, HTML, Agile, Data Structures, Market Research",Bachelors,Product Manager
+Ethan Johnson,12,"UI/UX, Deep Learning, Visual Arts, R, Creativity, Web Design, InDesign, Photoshop, Typography",Masters,Graphic Designer
+George Anderson,1,"Git, Figma, C++, Python, SQL, Node.js, Typography",Bachelors,Software Engineer
+Fiona Johnson,9,"Deep Learning, Pandas, R, NLP, User Stories, Python, PyTorch, Market Research, TensorFlow",Bachelors,Data Scientist
+Alice Jones,8,"Marketing, Git, CRM, Customer Relationship Management, Communication, React, Negotiation",High School,Sales Representative
+Sarah Garcia,7,"Typography, Visual Arts, Pandas, NLP, Statistics, SQL, NumPy, TensorFlow, Data Visualization",Masters,Data Scientist
+Ethan Davis,0,"UI/UX, Deep Learning, Figma, Visual Arts, Illustrator, NLP, Web Design, Adobe Creative Suite, Photoshop, Typography",Associate Degree,Graphic Designer
+Alice Johnson,7,"Marketing, CRM, Customer Relationship Management, Lead Generation, Creativity, Web Design, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Associate Degree,Sales Representative
+Michael Rodriguez,2,"Git, Algorithms, CSS, JavaScript, Web Design, Data Structures, HTML, Python, React, Typography",Bachelors,Software Engineer
+George Johnson,4,"Deep Learning, Lead Generation, NLP, Statistics, SQL, PyTorch, Salesforce, Machine Learning, TensorFlow",Masters,Data Scientist
+Hannah Williams,3,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, PyTorch, Data Visualization",Masters,Product Manager
+John Williams,1,"Marketing, CRM, Customer Relationship Management, Visual Arts, Lead Generation, Creativity, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Sarah Johnson,15,"Git, Pandas, Java, JavaScript, Node.js, React, Data Structures, Data Visualization",Associate Degree,Software Engineer
+Diana Davis,14,"CRM, Customer Relationship Management, CSS, Java, HTML, Node.js, SQL, Data Structures",Bachelors,Software Engineer
+George Jones,5,"UI/UX, CRM, Figma, Cold Calling, Illustrator, Creativity, Adobe Creative Suite, Photoshop, Typography",Masters,Graphic Designer
+Bob Garcia,4,"Marketing, Conflict Resolution, Performance Management, Communication, Recruiting, HR Policies, Onboarding, Negotiation, Talent Acquisition",Masters,HR Manager
+Sarah Garcia,3,"Marketing, CRM, Customer Relationship Management, Lead Generation, Employee Relations, Communication, Sales Pitch, Salesforce, HR Policies, Negotiation, Cold Calling",Masters,Sales Representative
+Fiona Martinez,9,"Marketing, CRM, Customer Relationship Management, Communication, Sales Pitch, Product Roadmap, Market Research, Cold Calling",Masters,Sales Representative
+Sarah Davis,3,"UI/UX, Visual Arts, Employee Relations, Web Design, Adobe Creative Suite, Talent Acquisition, Typography",Bachelors,Graphic Designer
+Alice Wilson,7,"Data Analytics, Leadership, Product Lifecycle, Web Design, Adobe Creative Suite, Agile, Scrum",Bachelors,Product Manager
+David Rodriguez,8,"Marketing, UI/UX, CRM, Figma, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Charlie Johnson,10,"UI/UX, Deep Learning, Figma, NLP, Web Design, Adobe Creative Suite, InDesign, Photoshop, Typography",Masters,Graphic Designer
+Michael Brown,5,"Git, UI/UX, Figma, Visual Arts, Illustrator, Algorithms, Creativity, Web Design, InDesign, Typography",Bachelors,Graphic Designer
+Sarah Martinez,8,"R, NLP, Communication, Statistics, SQL, NumPy, Machine Learning, TensorFlow, Negotiation, Data Visualization",Masters,Data Scientist
+Fiona Smith,9,"Data Analytics, Deep Learning, Stakeholder Management, Pandas, SQL, Machine Learning, TensorFlow",Bachelors,Data Scientist
+Ethan Anderson,0,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Adobe Creative Suite, InDesign, Negotiation, Cold Calling",Masters,Sales Representative
+Jane Brown,11,"Git, CSS, C++, Communication, Docker, Node.js, SQL, Data Structures, Onboarding",High School,Software Engineer
+Michael Brown,6,"Deep Learning, Pandas, NLP, User Stories, Product Lifecycle, SQL, NumPy, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+Michael Smith,2,"Git, Algorithms, CSS, Java, HTML, Python, Docker, SQL, Communication, Salesforce, React",Bachelors,Software Engineer
+Charlie Davis,11,"Pandas, NLP, Python, Sales Pitch, PyTorch, TensorFlow, Cold Calling",Associate Degree,Data Scientist
+Jane Martinez,6,"Figma, Visual Arts, Illustrator, Creativity, Web Design, Adobe Creative Suite, SQL, PyTorch, InDesign, Typography",Bachelors,Graphic Designer
+John Miller,6,"Data Analytics, Conflict Resolution, Employee Relations, Performance Management, Recruiting, Scrum, Onboarding, Talent Acquisition",Associate Degree,HR Manager
+Jane Jones,6,"Data Analytics, Stakeholder Management, R, Leadership, User Stories, Product Lifecycle, Agile, Product Roadmap, Market Research, TensorFlow, Scrum",Bachelors,Product Manager
+David Williams,5,"UI/UX, Visual Arts, Illustrator, JavaScript, Creativity, Web Design, HTML, InDesign",Masters,Graphic Designer
+David Martinez,14,"UI/UX, Illustrator, Adobe Creative Suite, Statistics, InDesign, Photoshop, TensorFlow, Typography",Associate Degree,Graphic Designer
+George Rodriguez,9,"Marketing, CRM, Customer Relationship Management, Lead Generation, Algorithms, Communication, Sales Pitch, Docker, Salesforce, Cold Calling",Bachelors,Sales Representative
+Charlie Smith,9,"Deep Learning, Figma, Pandas, NLP, Web Design, Python, Statistics, NumPy, Machine Learning",Bachelors,Data Scientist
+Alice Davis,10,"Figma, Visual Arts, Illustrator, Creativity, Web Design, Communication, Adobe Creative Suite, Talent Acquisition, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Michael Jones,12,"Marketing, CRM, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Salesforce, PyTorch, TensorFlow, Negotiation, Cold Calling",Bachelors,Sales Representative
+David Wilson,9,"Git, Java, User Stories, HTML, Docker, SQL, Data Structures",Bachelors,Software Engineer
+Diana Davis,10,"JavaScript, Statistics, Python, NumPy, PyTorch, Machine Learning, TensorFlow",Bachelors,Data Scientist
+Bob Anderson,5,"Pandas, Leadership, Python, Statistics, Scrum, TensorFlow, Data Visualization",Masters,Data Scientist
+George Brown,13,"Deep Learning, CRM, Customer Relationship Management, Pandas, Statistics, Python, PyTorch",Associate Degree,Data Scientist
+George Miller,8,"Pandas, R, Adobe Creative Suite, SQL, NumPy, PyTorch, Machine Learning, Photoshop, Data Visualization",High School,Data Scientist
+Hannah Williams,0,"Stakeholder Management, Conflict Resolution, Employee Relations, Performance Management, Communication, Recruiting, Scrum, HR Policies, Onboarding, Talent Acquisition",High School,HR Manager
+Charlie Jones,8,"Deep Learning, Pandas, NLP, Statistics, Python, NumPy, PyTorch, Machine Learning, Photoshop, Typography",Bachelors,Data Scientist
+Ethan Brown,2,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Statistics, SQL, Agile, PyTorch, Market Research",Bachelors,Product Manager
+Emily Williams,13,"Git, JavaScript, Python, SQL, Product Roadmap, React, Data Structures, Market Research",Bachelors,Software Engineer
+John Martinez,0,"UI/UX, Figma, Visual Arts, Illustrator, Creativity, Web Design, Communication, Adobe Creative Suite, Sales Pitch, InDesign, Photoshop",Bachelors,Graphic Designer
+John Jones,15,"Git, Conflict Resolution, Communication, Node.js, Talent Acquisition, HR Policies, Recruiting",Bachelors,HR Manager
+Sarah Jones,6,"UI/UX, Figma, Visual Arts, Performance Management, Adobe Creative Suite, Talent Acquisition, Photoshop, Typography",Bachelors,Graphic Designer
+Sarah Johnson,7,"Marketing, Data Analytics, Customer Relationship Management, User Stories, Product Lifecycle, SQL, Scrum",Masters,Product Manager
+Sarah Martinez,0,"UI/UX, CSS, C++, HTML, Docker, Node.js, React, InDesign",Bachelors,Software Engineer
+Charlie Martinez,8,"Deep Learning, Pandas, NLP, JavaScript, Statistics, SQL, NumPy, Node.js, PyTorch, Machine Learning, TensorFlow",Bachelors,Data Scientist
+Bob Anderson,3,"Deep Learning, Pandas, NLP, C++, Statistics, Python, SQL, PyTorch, TensorFlow",Bachelors,Data Scientist
+George Miller,6,"Conflict Resolution, Employee Relations, Performance Management, User Stories, Talent Acquisition, HR Policies, Market Research, Onboarding, Recruiting",Masters,HR Manager
+Hannah Miller,12,"Git, Algorithms, HTML, Node.js, React, InDesign, Typography",Masters,Software Engineer
+David Wilson,15,"Marketing, UI/UX, CRM, Customer Relationship Management, Visual Arts, Lead Generation, Communication, Sales Pitch, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+Hannah Williams,1,"Illustrator, Algorithms, CSS, Java, HTML, Python, React, Photoshop",Bachelors,Software Engineer
+Sarah Brown,15,"Marketing, CRM, Customer Relationship Management, Lead Generation, Performance Management, Communication, Sales Pitch, Negotiation, Recruiting",Masters,Sales Representative
+Charlie Brown,3,"Employee Relations, Conflict Resolution, Performance Management, Communication, Python, Data Structures, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+David Brown,7,"Marketing, CRM, Figma, Customer Relationship Management, Lead Generation, Web Design, Communication, Sales Pitch, Salesforce, Cold Calling",Masters,Sales Representative
+Ethan Johnson,13,"Marketing, CRM, Figma, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Adobe Creative Suite, Negotiation, Cold Calling",Masters,Sales Representative
+Charlie Davis,10,"Figma, Visual Arts, Employee Relations, Conflict Resolution, Performance Management, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Diana Smith,13,"UI/UX, Figma, Illustrator, User Stories, Creativity, Product Lifecycle, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Diana Smith,10,"Stakeholder Management, User Stories, Product Lifecycle, JavaScript, Node.js, Agile, Market Research, Scrum",Bachelors,Product Manager
+Diana Williams,14,"Visual Arts, Illustrator, Conflict Resolution, Creativity, Web Design, Adobe Creative Suite, HR Policies, Photoshop, Typography",Bachelors,Graphic Designer
+Charlie Davis,3,"Git, Employee Relations, Conflict Resolution, Algorithms, Performance Management, Communication, HR Policies, Talent Acquisition",Bachelors,HR Manager
+Bob Brown,2,"UI/UX, Visual Arts, Employee Relations, Conflict Resolution, Performance Management, Communication, Recruiting, Onboarding, Talent Acquisition",High School,HR Manager
+Michael Garcia,15,"Stakeholder Management, Illustrator, Leadership, User Stories, Product Lifecycle, Creativity, Scrum",Associate Degree,Product Manager
+Jane Johnson,15,"Figma, Conflict Resolution, Employee Relations, Performance Management, Communication, Talent Acquisition, HR Policies, Photoshop, Onboarding, Recruiting",Masters,HR Manager
+John Johnson,10,"Git, Deep Learning, Pandas, Statistics, SQL, NumPy, PyTorch, Machine Learning, TensorFlow",Masters,Data Scientist
+Jane Garcia,13,"Deep Learning, R, NLP, Creativity, Python, Adobe Creative Suite, NumPy, PyTorch, Machine Learning, Data Visualization",High School,Data Scientist
+Michael Jones,9,"Data Analytics, Stakeholder Management, Leadership, User Stories, Product Lifecycle, Communication, SQL, Product Roadmap, Talent Acquisition, Market Research, Scrum",Masters,Product Manager
+Jane Johnson,12,"Stakeholder Management, Employee Relations, Leadership, User Stories, Product Lifecycle, Onboarding, Scrum",Bachelors,Product Manager
+Michael Davis,9,"Deep Learning, Pandas, R, NLP, Statistics, SQL, NumPy, Negotiation, Cold Calling",Bachelors,Data Scientist
+Jane Davis,8,"UI/UX, Figma, Visual Arts, Illustrator, Adobe Creative Suite, Node.js, SQL, Photoshop",Masters,Graphic Designer
+Fiona Wilson,3,"Conflict Resolution, Algorithms, Performance Management, JavaScript, Communication, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Emily Rodriguez,5,"Deep Learning, Pandas, R, HTML, Python, SQL, NumPy, React, Machine Learning, TensorFlow, Data Visualization",Masters,Data Scientist
+David Miller,3,"Git, Java, Adobe Creative Suite, SQL, Node.js, React, Photoshop",Associate Degree,Software Engineer
+Sarah Garcia,13,"CRM, Conflict Resolution, Communication, Recruiting, Salesforce, Negotiation, Cold Calling",Masters,Sales Representative
+John Garcia,1,"Data Analytics, Leadership, Product Lifecycle, SQL, Node.js, Data Structures, Market Research",Bachelors,Product Manager
+Emily Davis,0,"UI/UX, Typography, Conflict Resolution, Employee Relations, Communication, Talent Acquisition, HR Policies, Recruiting",Bachelors,HR Manager
+Bob Martinez,5,"Conflict Resolution, Employee Relations, Performance Management, Communication, Python, SQL, Talent Acquisition, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+Hannah Martinez,10,"R, Python, NumPy, Product Roadmap, Agile, Machine Learning, Data Visualization",Masters,Data Scientist
+George Brown,1,"Stakeholder Management, Leadership, NLP, SQL, Agile, Product Roadmap, PyTorch, Market Research",Bachelors,Product Manager
+Sarah Rodriguez,2,"Data Analytics, UI/UX, Stakeholder Management, InDesign, Product Lifecycle, Product Roadmap, Market Research, Scrum",Masters,Product Manager
+Hannah Davis,6,"UI/UX, Figma, Visual Arts, Illustrator, Web Design, Adobe Creative Suite, Python, Machine Learning, InDesign, Photoshop, Typography",Bachelors,Graphic Designer
+Charlie Anderson,8,"Deep Learning, Visual Arts, R, Statistics, Python, NumPy, PyTorch, Machine Learning, Photoshop, Data Visualization",Masters,Data Scientist
+John Davis,1,"Stakeholder Management, Pandas, NLP, Product Lifecycle, Statistics, SQL, NumPy, Machine Learning",Masters,Data Scientist
+Hannah Miller,6,"Marketing, CRM, Lead Generation, Employee Relations, Communication, Sales Pitch, Salesforce, HR Policies, Negotiation, Cold Calling",Bachelors,Sales Representative
+Hannah Davis,14,"Marketing, CRM, Customer Relationship Management, Lead Generation, Creativity, Sales Pitch, Salesforce, InDesign, Negotiation, Cold Calling",Bachelors,Sales Representative
+Michael Smith,3,"Marketing, CRM, Customer Relationship Management, Lead Generation, User Stories, Sales Pitch, Market Research",Masters,Sales Representative
+Hannah Martinez,8,"C++, JavaScript, User Stories, HTML, Python, Docker, Scrum",Bachelors,Software Engineer
+Michael Brown,9,"Git, Algorithms, C++, Creativity, Web Design, HTML, Python, Node.js, React, Data Structures",Bachelors,Software Engineer
+Michael Williams,7,"Visual Arts, Illustrator, Performance Management, Web Design, Communication, InDesign, Typography",Masters,Graphic Designer
+David Rodriguez,7,"Marketing, Deep Learning, Cold Calling, Pandas, NLP, Statistics, SQL, PyTorch, Machine Learning, TensorFlow, Data Visualization",Bachelors,Data Scientist
+David Martinez,2,"Conflict Resolution, Employee Relations, Performance Management, Communication, Sales Pitch, Talent Acquisition, Salesforce, HR Policies, Onboarding, Recruiting",Bachelors,HR Manager
+David Jones,15,"Marketing, Customer Relationship Management, Lead Generation, Communication, Sales Pitch, Python, Node.js, Salesforce, Negotiation, Cold Calling",Bachelors,Sales Representative
+Sarah Rodriguez,9,"Employee Relations, Communication, Statistics, NumPy, HR Policies, Onboarding, Recruiting",Masters,HR Manager

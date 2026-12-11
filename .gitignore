@@ -1,24 +1,11 @@
-# Byte-compiled / optimized / DLL files
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Model checkpoints & large binary assets
-models/resume_classifier.pkl
-models/vectorizer.pkl
-
-# Databases and CSV files
-data/resume_dataset.csv
-
-# Environment variables & API keys
+**/__pycache__/
+*.py[cod]
 .env
-.env.local
-
-# Operating System files
-.DS_Store
-Thumbs.db
-
-# Streamlit config and cache
-.streamlit/
-temp/
+.env.*
+!.env.example
+.pytest_cache/
+.idea/
+.vscode/
